@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="Radiology AI tools by Hassan Eldahrawi, diagnostic radiologist: a free offline DICOM viewer for Windows and Android with PACS, 3D volume rendering and MPR, plus radiology reporting and AI programs." />
-<meta name="keywords" content="free DICOM viewer, DICOM viewer Windows, DICOM viewer Android, PACS viewer, DICOMweb, DIMSE, 3D volume rendering, MPR, radiology AI tools, radiology software, medical imaging viewer, Hassan Eldahrawi" />
+<meta name="keywords" content="free DICOM viewer, DICOM viewer Windows, DICOM viewer Android, PACS viewer, DICOMweb, DIMSE, cine playback, calcium Agatston score, image fusion, 3D volume rendering, MPR, radiology AI tools, radiology software, medical imaging viewer, Hassan Eldahrawi" />
 <meta name="author" content="Hassan Eldahrawi" />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#000a33" />
@@ -49,12 +49,12 @@
       "name": "Personal DICOM Viewer",
       "applicationCategory": "MedicalApplication",
       "operatingSystem": "Windows 10, Windows 11, Android",
-      "softwareVersion": "1.9.5",
-      "downloadUrl": "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.5/DICOMViewer-1.9.5-setup.exe",
-      "description": "Free, fully offline DICOM viewer for Windows and Android: open files, folders, ZIP and CD/DVD, connect to PACS via DIMSE and DICOMweb, 3D volume rendering with 11 CT presets, Thick-Slab MPR, 3D Pick, specialty measurements (LLD, HKA, Böhler, Cobb, CTR, vessel stenosis, ellipsoid volume), and a first-run Quick-Start & Shortcuts Guide (F1).",
+      "softwareVersion": "1.9.6",
+      "downloadUrl": "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.6/DICOMViewer-1.9.6-setup.exe",
+      "description": "Free, fully offline DICOM viewer for Windows and Android: open files, folders, ZIP and CD/DVD, connect to PACS via DIMSE and DICOMweb, 3D volume rendering with 11 CT presets, Thick-Slab MPR, 3D Pick, specialty measurements (LLD, HKA, Böhler, Cobb, CTR, vessel stenosis, ellipsoid volume, calcium volume & Agatston score), cine playback with anonymized GIF/MP4 export, image fusion overlay (PET/CT, MRI T2/DWI), open DICOM ZIP from URL, manual pixel calibration, and a first-run Quick-Start & Shortcuts Guide (F1). Windows v1.9.6, Android v1.9.3.",
       "author": { "@type": "Person", "name": "Hassan Eldahrawi" },
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "featureList": "PACS (DIMSE & DICOMweb), 3D volume rendering, 11 CT presets, Thick-Slab MPR, 3D Pick, specialty measurements, Spine/Rib Stamp, Key Images saved per study with batch anonymized PNG export, Quick-Start & Shortcuts Guide (F1), works offline"
+      "featureList": "PACS (DIMSE & DICOMweb), open DICOM ZIP from URL, pdv:// links, 3D volume rendering, 11 CT presets, Thick-Slab MPR, 3D Pick, cine playback (Loop/Bounce) with anonymized GIF/MP4 export, image fusion overlay, specialty measurements, calcium volume & Agatston score, manual pixel calibration, Spine/Rib Stamp, Key Images saved per study with batch anonymized PNG export, Quick-Start & Shortcuts Guide (F1), works offline"
     },
     {
       "@type": "FAQPage",
@@ -749,8 +749,8 @@
           <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="chip_free">100% free</span></span>
           <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="chip_offline">Works offline</span></span>
           <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="chip_light">Lightweight</span></span>
-          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 5.5 11 4.5v7H4zM12.5 4.3 20 3.5v8h-7.5zM4 13h7v6.5L4 18.5zM12.5 13H20v7.5l-7.5-.8z" fill="#7ab8ff"/></svg><span data-i18n="chip_windows">Windows 10 / 11 x64</span></span>
-          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m7.5 4.5 1.8 2.6M16.5 4.5l-1.8 2.6" stroke="#22e07a" stroke-width="1.8" stroke-linecap="round"/><path d="M5.5 10.5a6.5 6.5 0 0 1 13 0z" fill="#22e07a"/><circle cx="9.5" cy="8.6" r="1" fill="#02150a"/><circle cx="14.5" cy="8.6" r="1" fill="#02150a"/><path d="M6 12h12v6.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 18.5z" fill="#22e07a" opacity=".85"/></svg><span data-i18n="chip_android">Android app</span></span>
+          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 5.5 11 4.5v7H4zM12.5 4.3 20 3.5v8h-7.5zM4 13h7v6.5L4 18.5zM12.5 13H20v7.5l-7.5-.8z" fill="#7ab8ff"/></svg><span data-i18n="chip_windows">Windows 10 / 11 x64 · v1.9.6</span></span>
+          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m7.5 4.5 1.8 2.6M16.5 4.5l-1.8 2.6" stroke="#22e07a" stroke-width="1.8" stroke-linecap="round"/><path d="M5.5 10.5a6.5 6.5 0 0 1 13 0z" fill="#22e07a"/><circle cx="9.5" cy="8.6" r="1" fill="#02150a"/><circle cx="14.5" cy="8.6" r="1" fill="#02150a"/><path d="M6 12h12v6.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 18.5z" fill="#22e07a" opacity=".85"/></svg><span data-i18n="chip_android">Android app · v1.9.3</span></span>
         </div>
       </div>
 
@@ -915,6 +915,7 @@
             <li data-i18n-html="f1_c">Fast <b>local database</b> of your patients and studies</li>
             <li data-i18n-html="f1_d">Smooth, flexible browsing through every series</li>
             <li data-i18n-html="f1_e">Available for <b>Windows and Android</b> — read on your laptop or your phone/tablet</li>
+            <li data-i18n-html="f1_f"><b>Open a DICOM ZIP straight from a URL</b> (<code>Ctrl+Shift+U</code>) — including Google Drive and Dropbox links, plus <code>pdv://</code> links that open a study in one click</li>
           </ul>
         </article>
         <article class="card feat reveal">
@@ -924,6 +925,8 @@
             <li data-i18n-html="f2_a"><b>11 ready CT presets</b> — bone, lung, soft tissue, CTA, airways, spine fractures, kidney stones, teeth, and more</li>
             <li data-i18n-html="f2_b"><b>3D Pick</b> — click any point on the 3D model and jump straight to it in Axial / Coronal / Sagittal</li>
             <li data-i18n-html="f2_c"><b>Thick-Slab MPR</b> (MIP / MinIP / Average) with adjustable slab thickness for vessels and airways</li>
+            <li data-i18n-html="f2_d"><b>Cine playback</b> for angiography, fluoroscopy and ultrasound loops (<code>XA</code>/<code>RF</code>/<code>US</code>) and CT/MR stacks — Loop or Bounce, <code>Space</code> to play/pause</li>
+            <li data-i18n-html="f2_e"><b>Image fusion overlay</b> — lay PET over CT or DWI over T2 with adjustable transparency and colormaps, right on the active view</li>
           </ul>
         </article>
         <article class="card feat reveal">
@@ -933,6 +936,8 @@
             <li data-i18n-html="f3_a"><b>Bone &amp; joints:</b> limb-length discrepancy (LLD), HKA bowing angle, Böhler's angle, Cobb angle</li>
             <li data-i18n-html="f3_b"><b>Chest, vessels &amp; tumors:</b> cardiothoracic ratio (CTR), vessel stenosis %, ellipsoid volume in mL</li>
             <li data-i18n-html="f3_c">Designed around the measurements of <b>daily reporting</b>, not generic ruler tools</li>
+            <li data-i18n-html="f3_d"><b>Calcium volume &amp; Agatston score</b> per vessel (LM, LAD, LCx, RCA) — click a calcified lesion to assign it and watch the score update</li>
+            <li data-i18n-html="f3_e"><b>Manual pixel calibration</b> — draw over a catheter or ruler of known length and measurements on uncalibrated studies become trustworthy again</li>
           </ul>
         </article>
         <article class="card feat reveal">
@@ -943,6 +948,7 @@
             <li data-i18n-html="f4_b"><b>Prior Studies</b> comparison with Sync Stack Offset, scrolling current and prior at the same anatomical level</li>
             <li data-i18n-html="f4_c"><b>Key Images</b> strip — save the slices with pathology in one click and jump back instantly</li>
             <li data-i18n-html="f4_d"><b>Anonymized PNG export</b> for teaching cases, keeping your measurements and window/level while removing patient data</li>
+            <li data-i18n-html="f4_e"><b>Anonymized cine export</b> — save the loop or stack as a <b>GIF or MP4</b> for teaching and presentations, patient corner tags stripped, works out of the box</li>
           </ul>
         </article>
       </div>
@@ -962,6 +968,9 @@
         <span data-i18n="m_stamp">Spine / Rib Stamp</span>
         <span>3D Pick</span>
         <span>Thick-Slab MPR</span>
+        <span data-i18n="m_calcium">Calcium volume &amp; Agatston</span>
+        <span data-i18n="m_cine">Cine GIF / MP4</span>
+        <span data-i18n="m_fusion">Fusion PET/CT · T2/DWI</span>
       </div>
     </section>
 
@@ -972,18 +981,18 @@
           <h2 style="margin-top:18px">Personal DICOM Viewer</h2>
           <p data-i18n="dl_sub">Free forever — no subscriptions, no license fees, no payment to unlock core features. Install it on Windows or on your Android phone/tablet, and it works completely offline on ordinary devices.</p>
           <div class="dl-btns">
-            <a class="btn primary" href="https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.5/DICOMViewer-1.9.5-setup.exe" id="dlBtn">
+            <a class="btn primary" href="https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.6/DICOMViewer-1.9.6-setup.exe" id="dlBtn">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19.5h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
               <span data-i18n="dl_btn">Download for Windows</span>
             </a>
-            <a class="btn ghost" href="https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.5/PersonalDICOMViewer-1.9.2-android-3d-release.apk" id="dlBtnAndroid">
+            <a class="btn ghost" href="https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.6/PersonalDICOMViewer-1.9.3-android-3d-release.apk" id="dlBtnAndroid">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m7.5 3.5 1.8 2.6M16.5 3.5l-1.8 2.6" stroke="#22e07a" stroke-width="1.8" stroke-linecap="round"/><path d="M5.5 10a6.5 6.5 0 0 1 13 0z" fill="#22e07a"/><circle cx="9.5" cy="8.1" r="1" fill="#02150a"/><circle cx="14.5" cy="8.1" r="1" fill="#02150a"/><path d="M6 11.5h12V18a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 18z" fill="#22e07a" opacity=".85"/></svg>
               <span data-i18n="dl_btn_android">Download for Android</span>
             </a>
           </div>
           <div class="dl-note">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#38d6f5" stroke-width="2"/><path d="M12 8v5m0 3.5v.01" stroke="#38d6f5" stroke-width="2.2" stroke-linecap="round"/></svg>
-            <span data-i18n="dl_note">Official downloads are hosted on GitHub Releases — Windows installer v1.9.5 and the Android APK. Only download from these links.</span>
+            <span data-i18n="dl_note">Official downloads are hosted on GitHub Releases — Windows installer v1.9.6 and Android v1.9.3 (APK). Only download from these links.</span>
           </div>
           <div><span class="dl-counter" hidden>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19.5h16" stroke="#22e07a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -991,8 +1000,8 @@
           </span></div>
         </div>
         <ul class="reqs">
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_os"><b>Windows 10 / 11</b> (64-bit)</span></li>
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_android"><b>Android</b> phone or tablet</span></li>
+          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_os"><b>Windows 10 / 11</b> (64-bit) — v1.9.6</span></li>
+          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_android"><b>Android</b> phone or tablet — v1.9.3</span></li>
           <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_offline"><b>Fully offline</b> — no internet needed after install</span></li>
           <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_light"><b>Lightweight</b> — runs smoothly on regular laptops and Android devices</span></li>
           <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_free"><b>Completely free</b> — every core feature included</span></li>
@@ -1005,8 +1014,31 @@
       <div class="versions reveal">
         <article class="ver current">
           <div class="ver-meta">
-            <span class="vtag">v1.9.5</span>
+            <span class="vtag">v1.9.6</span>
             <span class="ptag free" data-i18n="ver_current">Current</span>
+            <span class="vnote" dir="ltr">Windows · Android v1.9.3</span>
+            <span class="vnote" dir="ltr">2026-12-17</span>
+          </div>
+          <div>
+            <h4 data-i18n="v196_title">Cine Playback &amp; Export, Calcium Scoring, Fusion &amp; Open from URL</h4>
+            <h5 data-i18n="v196_added">Added</h5>
+            <ul>
+              <li data-i18n-html="v196_a1"><b>Cine playback:</b> play multi-frame angiography, fluoroscopy and ultrasound (<code>XA</code>/<code>RF</code>/<code>US</code>) and CT/MR slice stacks as smooth loops — automatic frame rate, <b>Loop</b> or <b>Bounce</b> mode, <code>Space</code> to play/pause, arrow keys to step frame by frame.</li>
+              <li data-i18n-html="v196_a2"><b>Anonymized cine export:</b> save the loop or stack as a <b>GIF or MP4</b> for teaching and presentations, with patient corner overlays stripped — MP4 works out of the box, nothing extra to install.</li>
+              <li data-i18n-html="v196_a3"><b>Manual pixel calibration:</b> draw a line over an object of known length (a catheter, a ruler) and measurements on uncalibrated <code>XA</code>/<code>RF</code>/<code>CR</code>/<code>DR</code> studies become trustworthy again.</li>
+              <li data-i18n-html="v196_a4"><b>Open DICOM ZIP from a URL</b> (<code>Ctrl+Shift+U</code> or the start screen) — paste a link, including Google Drive and Dropbox, and the study downloads and opens; <code>pdv://</code> links open studies straight from the web into the running app.</li>
+              <li data-i18n-html="v196_a5"><b>Calcium volume &amp; Agatston score:</b> click calcified lesions on CT to assign them per vessel (LM, LAD, LCx, RCA) and get the volume (<code>mm³</code>) and Agatston summary, ready to copy into your report.</li>
+              <li data-i18n-html="v196_a6"><b>Image fusion overlay:</b> lay a second series over the active view — PET over CT, DWI over T2 — with an opacity slider and colormaps (Hot Iron, Jet, Viridis, Grayscale).</li>
+            </ul>
+            <h5 data-i18n="v196_android">Android 1.9.3 — Fixed</h5>
+            <ul>
+              <li data-i18n-html="v196_b1"><b>Opening studies from other apps just works:</b> studies shared from file managers and messaging apps — including Arabic and Unicode filenames — now open reliably instead of failing to decode.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="ver">
+          <div class="ver-meta">
+            <span class="vtag">v1.9.5</span>
             <span class="vnote" dir="ltr">2026-12-16</span>
           </div>
           <div>
@@ -2013,8 +2045,8 @@ document.addEventListener("click", function(e){
 var SITE_CONFIG = {
   githubRepo: "Eldahrawi/Personal-DICOM-Viewer",
   downloads: {
-    windows: "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.5/DICOMViewer-1.9.5-setup.exe",
-    android: "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.5/PersonalDICOMViewer-1.9.2-android-3d-release.apk"
+    windows: "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.6/DICOMViewer-1.9.6-setup.exe",
+    android: "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.6/PersonalDICOMViewer-1.9.3-android-3d-release.apk"
   },
   social: {
     facebook:  "https://www.facebook.com/share/1HNQPsLXmi/",
@@ -2446,7 +2478,7 @@ ar: {
   hero_title:'أدوات أشعة تعمل بالطريقة التي يعمل بها <span class="grad">أطباء الأشعة</span>.',
   hero_lead:"أنا حسن، طبيب أشعة أبني البرامج التي تمنيت دائمًا وجودها على اللابتوب والهاتف الخاصين بي — سريعة، مركّزة، مجانية، وتعمل بالكامل دون إنترنت، على ويندوز وأندرويد. لا محطات عمل ثقيلة، ولا تراخيص بأسعار فلكية.",
   hero_cta1:"حمّل Personal DICOM Viewer", hero_cta2:"اكتشف المميزات",
-  chip_free:"مجاني بالكامل", chip_offline:"يعمل دون إنترنت", chip_light:"خفيف وسريع", chip_windows:"Windows 10 / 11 x64", chip_android:"تطبيق أندرويد",
+  chip_free:"مجاني بالكامل", chip_offline:"يعمل دون إنترنت", chip_light:"خفيف وسريع", chip_windows:"Windows 10 / 11 x64 · v1.9.6", chip_android:"تطبيق أندرويد · v1.9.3",
   preset_soft:"الأنسجة الرخوة", preset_bone:"العظام", preset_lung:"الرئة", preset_airway:"مجرى الهواء", preset_custom:"مخصص",
   wl_level:"مستوى النافذة", wl_width:"عرض النافذة",
   feat_title:"كل ما تحتاجه لقراءة أي فحص، في أي مكان",
@@ -2470,18 +2502,34 @@ ar: {
   f4_b:"<b>مقارنة الفحوصات السابقة (Prior Studies)</b> مع قفل التمرير المتزامن (Sync Stack Offset) لتحريك الحالي والسابق عند المستوى التشريحي نفسه",
   f4_c:"<b>شريط اللقطات المهمة (Key Images)</b> — احفظ المقاطع التي بها المرض بضغطة واحدة وارجع إليها فورًا",
   f4_d:"<b>تصدير PNG مجهّل الهوية</b> للحالات التعليمية، مع الاحتفاظ بقياساتك وإعدادات النافذة وحذف بيانات المريض",
+  f1_f:"<b>افتح ملف DICOM ZIP مباشرة من رابط</b> (<code>Ctrl+Shift+U</code>) — بما في ذلك روابط Google Drive وDropbox، وروابط <code>pdv://</code> التي تفتح الفحص بضغطة واحدة",
+  f2_d:"<b>تشغيل سينمائي (Cine)</b> لحلقات القسطرة والفلوروسكوبي والموجات فوق الصوتية (<code>XA</code>/<code>RF</code>/<code>US</code>) ولمقاطع CT/MR — وضع Loop أو Bounce، وزر <code>Space</code> للتشغيل والإيقاف",
+  f2_e:"<b>دمج الصور (Image Fusion)</b> — ضع PET فوق CT أو DWI فوق T2 مع تحكم في الشفافية وخرائط الألوان، مباشرة على العرض الحالي",
+  f3_d:"<b>حجم الكالسيوم ودرجة Agatston</b> لكل شريان (LM وLAD وLCx وRCA) — اضغط على التكلس لتعيينه وشاهد الدرجة تتحدث فورًا",
+  f3_e:"<b>معايرة يدوية للبكسل</b> — ارسم خطًا فوق قسطرة أو مسطرة معلومة الطول فتصبح القياسات في الفحوصات غير المعايَرة موثوقة من جديد",
+  f4_e:"<b>تصدير سينمائي مجهّل الهوية</b> — احفظ الحلقة أو المقاطع كـ<b>GIF أو MP4</b> للتعليم والعروض، مع حذف بيانات المريض من الأركان، ويعمل مباشرة دون أي تثبيت إضافي",
+  m_calcium:"حجم الكالسيوم وAgatston", m_cine:"Cine GIF / MP4", m_fusion:"دمج PET/CT · T2/DWI",
   meas_title:"القياسات في لمحة", meas_sub:"القياسات التخصصية التي يطلبها أطباء الأشعة، جاهزة في شريط الأدوات.",
   m_lld:"طول الأطراف", m_hka:"زاوية التقوس", m_bohler:"زاوية العقب", m_cobb:"زاوية الجنف", m_ctr:"نسبة القلب للصدر",
   m_stenosis:"تضيق الشرايين ٪", m_volume:"حجم الإليبسويد (مل)", m_stamp:"ترقيم الفقرات والأضلاع",
   dl_kicker:"التحميل",
   dl_sub:"مجاني للأبد — لا اشتراكات، لا رسوم ترخيص، لا دفع لفتح المميزات الأساسية. ثبّته على ويندوز أو على هاتف/تابلت أندرويد، وسيعمل بالكامل دون إنترنت على أجهزة عادية.",
   dl_btn:"التحميل لويندوز", dl_btn_android:"التحميل لأندرويد",
-  dl_note:"التحميلات الرسمية مستضافة على GitHub Releases — مثبّت ويندوز v1.9.5 وتطبيق أندرويد (APK). حمّل من هذه الروابط فقط.",
-  req_os:"<b>Windows 10 / 11</b> ‏(64-bit)",
-  req_android:"هاتف أو تابلت <b>أندرويد</b>",
+  dl_note:"التحميلات الرسمية مستضافة على GitHub Releases — مثبّت ويندوز v1.9.6 وتطبيق أندرويد v1.9.3 (APK). حمّل من هذه الروابط فقط.",
+  req_os:"<b>Windows 10 / 11</b> ‏(64-bit) — v1.9.6",
+  req_android:"هاتف أو تابلت <b>أندرويد</b> — v1.9.3",
   req_offline:"<b>يعمل دون إنترنت بالكامل</b> — لا حاجة للاتصال بعد التثبيت",
   req_light:"<b>خفيف</b> — يعمل بسلاسة على اللابتوبات وأجهزة أندرويد العادية",
   req_free:"<b>مجاني بالكامل</b> — كل المميزات الأساسية مشمولة",
+  v196_title:"تشغيل وتصدير سينمائي، وحساب الكالسيوم، ودمج الصور، والفتح من رابط",
+  v196_added:"أُضيف", v196_android:"أندرويد 1.9.3 — إصلاحات",
+  v196_a1:"<b>تشغيل سينمائي (Cine):</b> شغّل فحوصات القسطرة والفلوروسكوبي والموجات فوق الصوتية متعددة الإطارات (<code>XA</code>/<code>RF</code>/<code>US</code>) ومقاطع CT/MR كحلقات سلسة — سرعة إطارات تلقائية، ووضع <b>Loop</b> أو <b>Bounce</b>، وزر <code>Space</code> للتشغيل والإيقاف، والأسهم للتنقل إطارًا بإطار.",
+  v196_a2:"<b>تصدير سينمائي مجهّل الهوية:</b> احفظ الحلقة أو المقاطع كـ<b>GIF أو MP4</b> للتعليم والعروض، مع حذف بيانات المريض من الأركان — وتصدير MP4 يعمل مباشرة دون تثبيت أي شيء إضافي.",
+  v196_a3:"<b>معايرة يدوية للبكسل:</b> ارسم خطًا فوق جسم معلوم الطول (قسطرة أو مسطرة) فتصبح القياسات في فحوصات <code>XA</code>/<code>RF</code>/<code>CR</code>/<code>DR</code> غير المعايَرة موثوقة من جديد.",
+  v196_a4:"<b>فتح DICOM ZIP من رابط</b> (<code>Ctrl+Shift+U</code> أو من شاشة البداية) — الصق الرابط، بما في ذلك Google Drive وDropbox، فيُنزّل الفحص ويُفتح؛ وروابط <code>pdv://</code> تفتح الفحوصات من الويب مباشرة داخل البرنامج الجاري.",
+  v196_a5:"<b>حجم الكالسيوم ودرجة Agatston:</b> اضغط على التكلسات في CT لتعيينها لكل شريان (LM وLAD وLCx وRCA) واحصل على الحجم (<code>mm³</code>) وملخص Agatston جاهزًا للنسخ في تقريرك.",
+  v196_a6:"<b>دمج الصور (Image Fusion):</b> ضع سلسلة ثانية فوق العرض الحالي — PET فوق CT أو DWI فوق T2 — مع منزلق للشفافية وخرائط ألوان (Hot Iron وJet وViridis وGrayscale).",
+  v196_b1:"<b>فتح الفحوصات من تطبيقات أخرى يعمل بسلاسة:</b> الفحوصات المرسلة من مديري الملفات وتطبيقات المراسلة — بما في ذلك أسماء الملفات العربية وUnicode — تُفتح الآن بموثوقية بدل أن تفشل.",
   ver_title:"سجل الإصدارات", ver_current:"الحالي",
   v195_title:"دليل البدء السريع و3D أكثر سلاسة وتجربة أول تشغيل أنظف",
   v195_added:"أُضيف", v195_improved:"تحسينات", v195_fixed:"إصلاحات",
@@ -2570,7 +2618,7 @@ de: {
   hero_title:'Radiologie-Werkzeuge, die so arbeiten wie <span class="grad">Radiologen</span>.',
   hero_lead:"Ich bin Hassan Eldahrawi, Radiologe, und baue die Software, die ich mir immer auf meinem eigenen Laptop und Handy gewünscht habe — schnell, fokussiert, kostenlos und komplett offline, für Windows und Android. Keine schweren Workstations, keine astronomischen Lizenzen.",
   hero_cta1:"Personal DICOM Viewer holen", hero_cta2:"Funktionen entdecken",
-  chip_free:"100 % kostenlos", chip_offline:"Funktioniert offline", chip_light:"Leichtgewichtig", chip_windows:"Windows 10 / 11 x64", chip_android:"Android-App",
+  chip_free:"100 % kostenlos", chip_offline:"Funktioniert offline", chip_light:"Leichtgewichtig", chip_windows:"Windows 10 / 11 x64 · v1.9.6", chip_android:"Android-App · v1.9.3",
   preset_soft:"Weichteil", preset_bone:"Knochen", preset_lung:"Lunge", preset_airway:"Atemwege", preset_custom:"Benutzerdefiniert",
   wl_level:"Fensterlage", wl_width:"Fensterbreite",
   feat_title:"Alles, was Sie zum Befunden brauchen — überall",
@@ -2594,18 +2642,34 @@ de: {
   f4_b:"<b>Voruntersuchungen (Prior Studies)</b> vergleichen mit Sync Stack Offset — aktuell und alt auf derselben anatomischen Höhe scrollen",
   f4_c:"<b>Key Images</b> — Schichten mit Pathologie per Klick speichern und sofort zurückspringen",
   f4_d:"<b>Anonymisierter PNG-Export</b> für Lehrfälle — mit Ihren Messungen und Fensterwerten, ohne Patientendaten",
+  f1_f:"<b>DICOM-ZIP direkt von einer URL öffnen</b> (<code>Ctrl+Shift+U</code>) — auch Google-Drive- und Dropbox-Links, plus <code>pdv://</code>-Links, die eine Untersuchung mit einem Klick öffnen",
+  f2_d:"<b>Cine-Wiedergabe</b> für Angiografie-, Durchleuchtungs- und Ultraschallschleifen (<code>XA</code>/<code>RF</code>/<code>US</code>) und CT/MR-Stapel — Loop oder Bounce, <code>Space</code> für Play/Pause",
+  f2_e:"<b>Bildfusion (Overlay)</b> — PET über CT oder DWI über T2 legen, mit einstellbarer Transparenz und Farbskalen, direkt in der aktiven Ansicht",
+  f3_d:"<b>Kalziumvolumen &amp; Agatston-Score</b> pro Gefäß (LM, LAD, LCx, RCA) — verkalkte Läsion anklicken, zuordnen, Score aktualisiert sich sofort",
+  f3_e:"<b>Manuelle Pixelkalibrierung</b> — Linie über einen Katheter oder ein Lineal bekannter Länge ziehen, und Messungen in unkalibrierten Untersuchungen sind wieder verlässlich",
+  f4_e:"<b>Anonymisierter Cine-Export</b> — Schleife oder Stapel als <b>GIF oder MP4</b> für Lehre und Vorträge speichern, Patientendaten in den Ecken entfernt, funktioniert sofort",
+  m_calcium:"Kalziumvolumen &amp; Agatston", m_cine:"Cine GIF / MP4", m_fusion:"Fusion PET/CT · T2/DWI",
   meas_title:"Messungen auf einen Blick", meas_sub:"Die Spezialmessungen, nach denen Radiologen fragen — griffbereit in der Werkzeugleiste.",
   m_lld:"Beinlänge", m_hka:"Bowing-Winkel", m_bohler:"Kalkaneuswinkel", m_cobb:"Skoliosewinkel", m_ctr:"kardiothorakaler Quotient",
   m_stenosis:"Gefäßstenose %", m_volume:"Ellipsoidvolumen (ml)", m_stamp:"Spine / Rib Stamp",
   dl_kicker:"Download",
   dl_sub:"Für immer kostenlos — keine Abos, keine Lizenzgebühren, keine Zahlung zum Freischalten der Kernfunktionen. Installieren Sie ihn unter Windows oder auf Ihrem Android-Handy/Tablet — er läuft komplett offline auf gewöhnlichen Geräten.",
   dl_btn:"Für Windows herunterladen", dl_btn_android:"Für Android herunterladen",
-  dl_note:"Die offiziellen Downloads werden über GitHub Releases bereitgestellt — Windows-Installationsprogramm v1.9.5 und die Android-APK. Laden Sie nur über diese Links herunter.",
-  req_os:"<b>Windows 10 / 11</b> (64-Bit)",
-  req_android:"<b>Android</b>-Handy oder -Tablet",
+  dl_note:"Die offiziellen Downloads werden über GitHub Releases bereitgestellt — Windows-Installationsprogramm v1.9.6 und Android v1.9.3 (APK). Laden Sie nur über diese Links herunter.",
+  req_os:"<b>Windows 10 / 11</b> (64-Bit) — v1.9.6",
+  req_android:"<b>Android</b>-Handy oder -Tablet — v1.9.3",
   req_offline:"<b>Komplett offline</b> — nach der Installation kein Internet nötig",
   req_light:"<b>Leichtgewichtig</b> — läuft flüssig auf normalen Laptops und Android-Geräten",
   req_free:"<b>Vollständig kostenlos</b> — alle Kernfunktionen enthalten",
+  v196_title:"Cine-Wiedergabe & Export, Kalzium-Scoring, Fusion & Öffnen per URL",
+  v196_added:"Hinzugefügt", v196_android:"Android 1.9.3 — Behoben",
+  v196_a1:"<b>Cine-Wiedergabe:</b> Mehrbild-Angiografie, Durchleuchtung und Ultraschall (<code>XA</code>/<code>RF</code>/<code>US</code>) sowie CT/MR-Schichtstapel als flüssige Schleifen abspielen — automatische Bildrate, <b>Loop</b>- oder <b>Bounce</b>-Modus, <code>Space</code> für Play/Pause, Pfeiltasten Bild für Bild.",
+  v196_a2:"<b>Anonymisierter Cine-Export:</b> Schleife oder Stapel als <b>GIF oder MP4</b> für Lehre und Vorträge speichern, Patientenangaben in den Ecken entfernt — MP4 funktioniert sofort, ohne Zusatzinstallation.",
+  v196_a3:"<b>Manuelle Pixelkalibrierung:</b> Linie über ein Objekt bekannter Länge ziehen (Katheter, Lineal), und Messungen in unkalibrierten <code>XA</code>/<code>RF</code>/<code>CR</code>/<code>DR</code>-Untersuchungen sind wieder verlässlich.",
+  v196_a4:"<b>DICOM-ZIP von einer URL öffnen</b> (<code>Ctrl+Shift+U</code> oder Startbildschirm) — Link einfügen, auch Google Drive und Dropbox, die Untersuchung lädt und öffnet sich; <code>pdv://</code>-Links öffnen Untersuchungen aus dem Web direkt in der laufenden App.",
+  v196_a5:"<b>Kalziumvolumen &amp; Agatston-Score:</b> Verkalkungen im CT anklicken und pro Gefäß zuordnen (LM, LAD, LCx, RCA) — Volumen (<code>mm³</code>) und Agatston-Zusammenfassung, bereit zum Kopieren in den Befund.",
+  v196_a6:"<b>Bildfusion (Overlay):</b> eine zweite Serie über die aktive Ansicht legen — PET über CT, DWI über T2 — mit Transparenzregler und Farbskalen (Hot Iron, Jet, Viridis, Grayscale).",
+  v196_b1:"<b>Untersuchungen aus anderen Apps öffnen sich zuverlässig:</b> Aus Dateimanagern und Messenger-Apps geteilte Untersuchungen — auch mit arabischen und Unicode-Dateinamen — öffnen sich jetzt statt zu scheitern.",
   ver_title:"Versionsverlauf", ver_current:"Aktuell",
   v195_title:"Quick-Start-Anleitung, flüssigeres 3D & Feinschliff für den ersten Start",
   v195_added:"Hinzugefügt", v195_improved:"Verbessert", v195_fixed:"Behoben",
@@ -2694,7 +2758,7 @@ fr: {
   hero_title:'Des outils de radiologie qui travaillent comme les <span class="grad">radiologues</span>.',
   hero_lead:"Je suis Hassan Eldahrawi, radiologue, et je construis les logiciels que j'ai toujours souhaité avoir sur mon propre portable et mon téléphone — rapides, ciblés, gratuits et entièrement hors ligne, sur Windows et Android. Ni stations de travail lourdes, ni licences astronomiques.",
   hero_cta1:"Obtenir Personal DICOM Viewer", hero_cta2:"Découvrir les fonctions",
-  chip_free:"100 % gratuit", chip_offline:"Fonctionne hors ligne", chip_light:"Léger", chip_windows:"Windows 10 / 11 x64", chip_android:"Application Android",
+  chip_free:"100 % gratuit", chip_offline:"Fonctionne hors ligne", chip_light:"Léger", chip_windows:"Windows 10 / 11 x64 · v1.9.6", chip_android:"Application Android · v1.9.3",
   preset_soft:"Tissus mous", preset_bone:"Os", preset_lung:"Poumon", preset_airway:"Voies aériennes", preset_custom:"Personnalisé",
   wl_level:"Niveau de fenêtre", wl_width:"Largeur de fenêtre",
   feat_title:"Tout ce qu'il faut pour lire un examen, partout",
@@ -2718,18 +2782,34 @@ fr: {
   f4_b:"<b>Examens antérieurs (Prior Studies)</b> avec Sync Stack Offset, pour faire défiler actuel et ancien au même niveau anatomique",
   f4_c:"<b>Key Images</b> — enregistrez les coupes avec pathologie en un clic et revenez-y instantanément",
   f4_d:"<b>Export PNG anonymisé</b> pour les cas d'enseignement, avec vos mesures et votre fenêtrage, sans données patient",
+  f1_f:"<b>Ouvrir un ZIP DICOM directement depuis une URL</b> (<code>Ctrl+Shift+U</code>) — y compris les liens Google Drive et Dropbox, et les liens <code>pdv://</code> qui ouvrent un examen en un clic",
+  f2_d:"<b>Lecture ciné</b> pour les boucles d'angiographie, de scopie et d'échographie (<code>XA</code>/<code>RF</code>/<code>US</code>) et les piles CT/MR — mode Loop ou Bounce, <code>Space</code> pour lecture/pause",
+  f2_e:"<b>Fusion d'images en superposition</b> — posez le PET sur le CT ou le DWI sur le T2, avec transparence réglable et cartes de couleurs, directement sur la vue active",
+  f3_d:"<b>Volume calcique &amp; score d'Agatston</b> par vaisseau (LM, LAD, LCx, RCA) — cliquez une lésion calcifiée pour l'assigner et le score se met à jour aussitôt",
+  f3_e:"<b>Calibration manuelle des pixels</b> — tracez une ligne sur un cathéter ou une règle de longueur connue et les mesures des examens non calibrés redeviennent fiables",
+  f4_e:"<b>Export ciné anonymisé</b> — enregistrez la boucle ou la pile en <b>GIF ou MP4</b> pour l'enseignement et les présentations, mentions patient retirées, prêt à l'emploi",
+  m_calcium:"Volume calcique &amp; Agatston", m_cine:"Ciné GIF / MP4", m_fusion:"Fusion PET/CT · T2/DWI",
   meas_title:"Les mesures en un coup d'œil", meas_sub:"Les mesures spécialisées que demandent les radiologues, prêtes dans la barre d'outils.",
   m_lld:"longueur des membres", m_hka:"angle HKA", m_bohler:"angle calcanéen", m_cobb:"angle de scoliose", m_ctr:"rapport cardiothoracique",
   m_stenosis:"Sténose vasculaire %", m_volume:"Volume ellipsoïde (ml)", m_stamp:"Spine / Rib Stamp",
   dl_kicker:"Téléchargement",
   dl_sub:"Gratuit pour toujours — aucun abonnement, aucun frais de licence, aucun paiement pour débloquer les fonctions essentielles. Installez-le sur Windows ou sur votre téléphone/tablette Android, et il fonctionne entièrement hors ligne sur des appareils ordinaires.",
   dl_btn:"Télécharger pour Windows", dl_btn_android:"Télécharger pour Android",
-  dl_note:"Les téléchargements officiels sont hébergés sur GitHub Releases — l'installeur Windows v1.9.5 et l'APK Android. Téléchargez uniquement depuis ces liens.",
-  req_os:"<b>Windows 10 / 11</b> (64 bits)",
-  req_android:"Téléphone ou tablette <b>Android</b>",
+  dl_note:"Les téléchargements officiels sont hébergés sur GitHub Releases — l'installeur Windows v1.9.6 et Android v1.9.3 (APK). Téléchargez uniquement depuis ces liens.",
+  req_os:"<b>Windows 10 / 11</b> (64 bits) — v1.9.6",
+  req_android:"Téléphone ou tablette <b>Android</b> — v1.9.3",
   req_offline:"<b>Entièrement hors ligne</b> — aucun internet requis après l'installation",
   req_light:"<b>Léger</b> — fluide sur les portables et appareils Android ordinaires",
   req_free:"<b>Entièrement gratuit</b> — toutes les fonctions essentielles incluses",
+  v196_title:"Lecture et export ciné, score calcique, fusion et ouverture depuis une URL",
+  v196_added:"Ajouté", v196_android:"Android 1.9.3 — Corrigé",
+  v196_a1:"<b>Lecture ciné :</b> lisez l'angiographie, la scopie et l'échographie multi-images (<code>XA</code>/<code>RF</code>/<code>US</code>) ainsi que les piles CT/MR en boucles fluides — cadence automatique, mode <b>Loop</b> ou <b>Bounce</b>, <code>Space</code> pour lecture/pause, flèches image par image.",
+  v196_a2:"<b>Export ciné anonymisé :</b> enregistrez la boucle ou la pile en <b>GIF ou MP4</b> pour l'enseignement et les présentations, mentions patient dans les coins retirées — le MP4 fonctionne d'emblée, rien à installer.",
+  v196_a3:"<b>Calibration manuelle des pixels :</b> tracez une ligne sur un objet de longueur connue (cathéter, règle) et les mesures des examens <code>XA</code>/<code>RF</code>/<code>CR</code>/<code>DR</code> non calibrés redeviennent fiables.",
+  v196_a4:"<b>Ouvrir un ZIP DICOM depuis une URL</b> (<code>Ctrl+Shift+U</code> ou écran de démarrage) — collez un lien, y compris Google Drive et Dropbox, l'examen se télécharge et s'ouvre ; les liens <code>pdv://</code> ouvrent les examens depuis le web dans l'application en cours.",
+  v196_a5:"<b>Volume calcique &amp; score d'Agatston :</b> cliquez les calcifications sur le CT pour les assigner par vaisseau (LM, LAD, LCx, RCA) et obtenez le volume (<code>mm³</code>) et le résumé Agatston, prêts à copier dans votre compte rendu.",
+  v196_a6:"<b>Fusion d'images en superposition :</b> posez une deuxième série sur la vue active — PET sur CT, DWI sur T2 — avec curseur d'opacité et cartes de couleurs (Hot Iron, Jet, Viridis, Grayscale).",
+  v196_b1:"<b>Ouvrir les examens depuis d'autres applications fonctionne :</b> les examens partagés depuis les gestionnaires de fichiers et les messageries — y compris avec des noms de fichiers arabes et Unicode — s'ouvrent désormais de façon fiable.",
   ver_title:"Historique des versions", ver_current:"Actuelle",
   v195_title:"Guide de démarrage rapide, 3D plus fluide et premier lancement soigné",
   v195_added:"Ajouté", v195_improved:"Amélioré", v195_fixed:"Corrigé",
