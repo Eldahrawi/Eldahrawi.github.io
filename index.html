@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="Radiology AI tools by Hassan Eldahrawi, diagnostic radiologist: a free offline DICOM viewer for Windows and Android with PACS, 3D volume rendering and MPR, plus radiology reporting and AI programs." />
-<meta name="keywords" content="free DICOM viewer, DICOM viewer Windows, DICOM viewer Android, PACS viewer, DICOMweb, DIMSE, cath lab, angiography, QCA measurements, coronary stenosis, DICOM C-STORE receiver, cine playback, calcium Agatston score, image fusion, 3D volume rendering, MPR, radiology AI tools, radiology software, medical imaging viewer, Hassan Eldahrawi" />
+<meta name="keywords" content="free DICOM viewer, DICOM viewer Windows, DICOM viewer Android, PACS viewer, DICOMweb, DIMSE, cath lab, angiography, QCA measurements, coronary stenosis, DICOM C-STORE receiver and sender, send DICOM to mobile QR, study report attachments, specialty calculators, PACS worklist, cine playback, calcium Agatston score, image fusion, 3D volume rendering, MPR, radiology AI tools, radiology software, medical imaging viewer, Hassan Eldahrawi" />
 <meta name="author" content="Hassan Eldahrawi" />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#00030f" />
@@ -49,12 +49,12 @@
       "name": "Personal DICOM Viewer",
       "applicationCategory": "MedicalApplication",
       "operatingSystem": "Windows 10, Windows 11, Android",
-      "softwareVersion": "1.9.8",
-      "downloadUrl": "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.8/DICOMViewer-1.9.8-setup.exe",
-      "description": "Free, fully offline DICOM viewer for Windows and Android: open files, folders, ZIP and CD/DVD, connect to PACS via DIMSE and DICOMweb, 3D volume rendering with 11 CT presets, Thick-Slab MPR, 3D Pick, specialty measurements (LLD, HKA, Böhler, Cobb, CTR, vessel stenosis, ellipsoid volume, calcium volume & Agatston score, cath lab QCA measurements with %DS/%AS stenosis), Cath Lab/Angiography mode for XA/RF with slow-motion cine and Runs Grid, direct modality LAN receiver (DICOM C-STORE SCP) with setup wizard, cine playback with anonymized GIF/MP4 export, image fusion overlay (PET/CT, MRI T2/DWI), open DICOM ZIP from URL, manual pixel calibration with catheter presets, and a first-run Quick-Start & Shortcuts Guide (F1). Windows v1.9.8, Android v1.9.3.",
+      "softwareVersion": "1.9.9",
+      "downloadUrl": "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.9/DICOMViewer-1.9.9-setup.exe",
+      "description": "Free, fully offline DICOM viewer for Windows and Android: open files, folders, ZIP and CD/DVD, connect to PACS via DIMSE and DICOMweb, 3D volume rendering with 11 CT presets, Thick-Slab MPR, 3D Pick, specialty measurements (LLD, HKA, Böhler, Cobb, CTR, vessel stenosis, ellipsoid volume, calcium volume & Agatston score, cath lab QCA measurements with %DS/%AS stenosis), Cath Lab/Angiography mode for XA/RF with slow-motion cine and Runs Grid, direct modality LAN receiver (DICOM C-STORE SCP) with setup wizard, send studies via C-STORE SCU and LAN Push to mobile by QR code, unified PACS hub (LAN/Orthanc worklist with auto-refresh + Remote PACS), study report attachments (DOCX/PDF/TXT) with measurements saved per study, smart clinical profile detection with specialty calculators (Neuro/Brain, Prostate/Pelvis/OB, Body/Liver/CT, MSK/Spine), in-app update checker, cine playback with anonymized GIF/MP4 export, image fusion overlay (PET/CT, MRI T2/DWI), open DICOM ZIP from URL, manual pixel calibration with catheter presets, and a first-run Quick-Start & Shortcuts Guide (F1). Windows v1.9.9, Android v1.9.3.",
       "author": { "@type": "Person", "name": "Hassan Eldahrawi" },
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "featureList": "PACS (DIMSE & DICOMweb), Cath Lab/Angiography mode (XA/RF), QCA measurements (RVD, MLD, %DS, %AS, lesion length, bifurcation angle), Runs Grid overview, direct modality LAN receiver (C-STORE SCP) with setup wizard, open DICOM ZIP from URL, pdv:// links, 3D volume rendering, 11 CT presets, Thick-Slab MPR, 3D Pick, cine playback (Loop/Bounce) with anonymized GIF/MP4 export, image fusion overlay, specialty measurements, calcium volume & Agatston score, manual pixel calibration, Spine/Rib Stamp, Key Images saved per study with batch anonymized PNG export, Quick-Start & Shortcuts Guide (F1), works offline"
+      "featureList": "PACS hub (LAN/Orthanc worklist auto-refresh, Remote PACS, DIMSE & DICOMweb), send study C-STORE SCU, LAN Push to mobile QR, study report attachments DOCX/PDF/TXT, measurements saved per study, smart clinical profile, specialty calculators (Neuro, Prostate/OB, Body/Liver, MSK/Spine), in-app update checker, 5 bundled fonts, Cath Lab/Angiography mode (XA/RF), QCA measurements (RVD, MLD, %DS, %AS, lesion length, bifurcation angle), Runs Grid overview, direct modality LAN receiver (C-STORE SCP) with setup wizard, open DICOM ZIP from URL, pdv:// links, 3D volume rendering, 11 CT presets, Thick-Slab MPR, 3D Pick, cine playback (Loop/Bounce) with anonymized GIF/MP4 export, image fusion overlay, specialty measurements, calcium volume & Agatston score, manual pixel calibration, Spine/Rib Stamp, Key Images saved per study with batch anonymized PNG export, Quick-Start & Shortcuts Guide (F1), works offline"
     },
     {
       "@type": "FAQPage",
@@ -822,7 +822,7 @@
           <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="chip_free">100% free</span></span>
           <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="chip_offline">Works offline</span></span>
           <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="chip_light">Lightweight</span></span>
-          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 5.5 11 4.5v7H4zM12.5 4.3 20 3.5v8h-7.5zM4 13h7v6.5L4 18.5zM12.5 13H20v7.5l-7.5-.8z" fill="#7ab8ff"/></svg><span data-i18n="chip_windows">Windows 10 / 11 x64 · v1.9.8</span></span>
+          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 5.5 11 4.5v7H4zM12.5 4.3 20 3.5v8h-7.5zM4 13h7v6.5L4 18.5zM12.5 13H20v7.5l-7.5-.8z" fill="#7ab8ff"/></svg><span data-i18n="chip_windows">Windows 10 / 11 x64 · v1.9.9</span></span>
           <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m7.5 4.5 1.8 2.6M16.5 4.5l-1.8 2.6" stroke="#22e07a" stroke-width="1.8" stroke-linecap="round"/><path d="M5.5 10.5a6.5 6.5 0 0 1 13 0z" fill="#22e07a"/><circle cx="9.5" cy="8.6" r="1" fill="#02150a"/><circle cx="14.5" cy="8.6" r="1" fill="#02150a"/><path d="M6 12h12v6.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 18.5z" fill="#22e07a" opacity=".85"/></svg><span data-i18n="chip_android">Android app · v1.9.3</span></span>
         </div>
       </div>
@@ -989,6 +989,7 @@
             <li data-i18n-html="f1_d">Smooth, flexible browsing through every series</li>
             <li data-i18n-html="f1_e">Available for <b>Windows and Android</b> — read on your laptop or your phone/tablet</li>
             <li data-i18n-html="f1_g"><b>Receive studies straight from your modality</b> over the local network (<code>C-STORE SCP</code>) — a 3-step setup wizard shows the exact IP, port and AE Title to enter on the ultrasound or cath lab, and incoming studies land in your local database automatically</li>
+            <li data-i18n-html="f1_h"><b>Send a study to your phone by QR</b> — <code>PACS → Send to Mobile (LAN Push QR)</code> shares it over your local network, and <code>Send Study (C-STORE SCU)</code> pushes it to another PACS or workstation; the unified <b>PACS hub</b> keeps your LAN/Orthanc worklist auto-refreshing (<code>30s</code>/<code>60s</code>) next to Remote PACS</li>
             <li data-i18n-html="f1_f"><b>Open a DICOM ZIP straight from a URL</b> (<code>Ctrl+Shift+U</code>) — including Google Drive and Dropbox links, plus <code>pdv://</code> links that open a study in one click</li>
           </ul>
         </article>
@@ -1013,6 +1014,7 @@
             <li data-i18n-html="f3_c">Designed around the measurements of <b>daily reporting</b>, not generic ruler tools</li>
             <li data-i18n-html="f3_d"><b>Calcium volume &amp; Agatston score</b> per vessel (LM, LAD, LCx, RCA) — click a calcified lesion to assign it and watch the score update</li>
             <li data-i18n-html="f3_f"><b>Cath Lab QCA measurements:</b> calibrate on the catheter (<code>5F</code>–<code>8F</code> presets), measure reference and minimum lumen diameter, and get <b>% diameter and area stenosis</b>, lesion length for stent sizing and bifurcation angle — with a copy-ready summary for your report</li>
+            <li data-i18n-html="f3_g"><b>Specialty calculators that follow the study:</b> smart clinical profile detection surfaces the right tools, with tabbed calculators for <b>Neuro / Brain</b>, <b>Prostate / Pelvis / OB</b>, <b>Body / Liver / CT</b> and <b>MSK / Spine</b></li>
             <li data-i18n-html="f3_e"><b>Manual pixel calibration</b> — draw over a catheter or ruler of known length and measurements on uncalibrated studies become trustworthy again</li>
           </ul>
         </article>
@@ -1024,6 +1026,7 @@
             <li data-i18n-html="f4_b"><b>Prior Studies</b> comparison with Sync Stack Offset, scrolling current and prior at the same anatomical level</li>
             <li data-i18n-html="f4_c"><b>Key Images</b> strip — save the slices with pathology in one click and jump back instantly</li>
             <li data-i18n-html="f4_d"><b>Anonymized PNG export</b> for teaching cases, keeping your measurements and window/level while removing patient data</li>
+            <li data-i18n-html="f4_f"><b>Reports attached to the study:</b> link <code>DOCX</code>, <code>PDF</code> or <code>TXT</code> reports to a study (<code>Tools → Study Reports…</code>) and find them again instantly — your measurements are saved per study too, so reopening picks up right where you left off</li>
             <li data-i18n-html="f4_e"><b>Anonymized cine export</b> — save the loop or stack as a <b>GIF or MP4</b> for teaching and presentations, patient corner tags stripped, works out of the box</li>
           </ul>
         </article>
@@ -1050,6 +1053,9 @@
         <span data-i18n="m_qca">QCA stenosis %DS / %AS</span>
         <span data-i18n="m_cathlab">Cath Lab / Angiography</span>
         <span data-i18n="m_lan">Receive from modality (LAN)</span>
+        <span data-i18n="m_reports">Report attachments</span>
+        <span data-i18n="m_qr">Send to mobile (QR)</span>
+        <span data-i18n="m_calc">Specialty calculators</span>
       </div>
     </section>
 
@@ -1060,18 +1066,18 @@
           <h2 style="margin-top:18px">Personal DICOM Viewer</h2>
           <p data-i18n="dl_sub">Free forever — no subscriptions, no license fees, no payment to unlock core features. Install it on Windows or on your Android phone/tablet, and it works completely offline on ordinary devices.</p>
           <div class="dl-btns">
-            <a class="btn primary" href="https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.8/DICOMViewer-1.9.8-setup.exe" id="dlBtn">
+            <a class="btn primary" href="https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.9/DICOMViewer-1.9.9-setup.exe" id="dlBtn">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19.5h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
               <span data-i18n="dl_btn">Download for Windows</span>
             </a>
-            <a class="btn ghost" href="https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.8/PersonalDICOMViewer-1.9.3-android-3d-release.apk" id="dlBtnAndroid">
+            <a class="btn ghost" href="https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.9/PersonalDICOMViewer-1.9.3-android-3d-release.apk" id="dlBtnAndroid">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m7.5 3.5 1.8 2.6M16.5 3.5l-1.8 2.6" stroke="#22e07a" stroke-width="1.8" stroke-linecap="round"/><path d="M5.5 10a6.5 6.5 0 0 1 13 0z" fill="#22e07a"/><circle cx="9.5" cy="8.1" r="1" fill="#02150a"/><circle cx="14.5" cy="8.1" r="1" fill="#02150a"/><path d="M6 11.5h12V18a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 18z" fill="#22e07a" opacity=".85"/></svg>
               <span data-i18n="dl_btn_android">Download for Android</span>
             </a>
           </div>
           <div class="dl-note">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#38d6f5" stroke-width="2"/><path d="M12 8v5m0 3.5v.01" stroke="#38d6f5" stroke-width="2.2" stroke-linecap="round"/></svg>
-            <span data-i18n="dl_note">Official downloads are hosted on GitHub Releases — Windows installer v1.9.8 and Android v1.9.3 (APK). Only download from these links.</span>
+            <span data-i18n="dl_note">Official downloads are hosted on GitHub Releases — Windows installer v1.9.9 and Android v1.9.3 (APK). Only download from these links.</span>
           </div>
           <div><span class="dl-counter" hidden>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19.5h16" stroke="#22e07a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -1079,7 +1085,7 @@
           </span></div>
         </div>
         <ul class="reqs">
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_os"><b>Windows 10 / 11</b> (64-bit) — v1.9.8</span></li>
+          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_os"><b>Windows 10 / 11</b> (64-bit) — v1.9.9</span></li>
           <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_android"><b>Android</b> phone or tablet — v1.9.3</span></li>
           <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_offline"><b>Fully offline</b> — no internet needed after install</span></li>
           <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#22e07a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n-html="req_light"><b>Lightweight</b> — runs smoothly on regular laptops and Android devices</span></li>
@@ -1093,8 +1099,34 @@
       <div class="versions">
         <article class="ver current reveal">
           <div class="ver-meta">
-            <span class="vtag">v1.9.8</span>
+            <span class="vtag">v1.9.9</span>
             <span class="ptag free" data-i18n="ver_current">Current</span>
+            <span class="vnote" dir="ltr">Windows · Android v1.9.3</span>
+            <span class="vnote" dir="ltr">2026-12-18</span>
+          </div>
+          <div>
+            <h4 data-i18n="v199_title">Reports, PACS Hub &amp; Specialty Calculators</h4>
+            <h5 data-i18n="v199_added">Added</h5>
+            <ul>
+              <li data-i18n-html="v199_a1"><b>Your report travels with the study:</b> attach <code>DOCX</code>, <code>PDF</code> and <code>TXT</code> reports to a study (<code>Tools → Study Reports…</code>) — they are auto-detected by study and readable in place, and your <b>measurements are saved per study</b>, so reopening a case picks up exactly where you left off.</li>
+              <li data-i18n-html="v199_a2"><b>Send studies out, not just in:</b> push a study to another PACS or workstation (<code>PACS → Send Study (C-STORE SCU)…</code>), or <b>send it to your phone</b> over the local network — scan the QR code (<code>PACS → Send to Mobile (LAN Push QR)…</code>) and the study is on your mobile, no cables or cloud.</li>
+              <li data-i18n-html="v199_a3"><b>One PACS hub:</b> the start-screen <code>PACS</code> card now holds <b>LAN / Orthanc (Worklist)</b> — with auto-refresh (<code>Off</code> / <code>30s</code> / <code>60s</code>), your choice of receive folder and a live status pill — alongside <b>Remote PACS</b>, with helpful tooltips across all six home-screen cards.</li>
+              <li data-i18n-html="v199_a4"><b>Calculators that follow the case:</b> smart clinical profile detection recognises the study type and surfaces the right specialty tools, with tabbed <b>Specialty Calculators</b> for <b>Neuro / Brain</b>, <b>Prostate / Pelvis / OB</b>, <b>Body / Liver / CT</b> and <b>MSK / Spine</b>.</li>
+              <li data-i18n-html="v199_a5"><b>Always know when there is a newer version:</b> <code>Help → Check for Updates…</code> checks GitHub Releases for you, with optional quiet checks at startup; five bundled fonts (Inter, IBM Plex Sans, Noto Sans, Roboto, Source Sans 3) switch instantly in <code>Settings → Typography</code>; and the Series Navigator collapses to a slim rail (<code>Ctrl+Shift+S</code>) with a floating <code>✕ Exit Fullscreen</code> pill when you need every pixel for the image.</li>
+            </ul>
+            <h5 data-i18n="v199_improved">Improved</h5>
+            <ul>
+              <li data-i18n-html="v199_i1"><b>A cleaner, calmer workspace:</b> a modern Fluent UI overhaul across dark and light themes — grouped settings cards, refreshed buttons, inputs, scrollbars and tooltips — with smoother grayscale rendering, a more compact default sidebar, one unified splash screen, and Cath Lab mode decluttered so only the angiography tools you need stay in view.</li>
+            </ul>
+            <h5 data-i18n="v199_fixed">Fixed</h5>
+            <ul>
+              <li data-i18n-html="v199_b1"><b>Measurements stay on their frame:</b> cine and angiography measurements are now scoped to the frame you drew them on instead of bleeding across the whole run; specialty calculator tabs scroll cleanly without clipping; and <code>Receive from Modality</code> / <code>Send to Mobile</code> moved into the <code>PACS</code> menu where you expect them.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="ver reveal">
+          <div class="ver-meta">
+            <span class="vtag">v1.9.8</span>
             <span class="vnote" dir="ltr">Windows · Android v1.9.3</span>
             <span class="vnote" dir="ltr">2026-12-17</span>
           </div>
@@ -2149,8 +2181,8 @@ document.addEventListener("click", function(e){
 var SITE_CONFIG = {
   githubRepo: "Eldahrawi/Personal-DICOM-Viewer",
   downloads: {
-    windows: "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.8/DICOMViewer-1.9.8-setup.exe",
-    android: "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.8/PersonalDICOMViewer-1.9.3-android-3d-release.apk"
+    windows: "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.9/DICOMViewer-1.9.9-setup.exe",
+    android: "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.9/PersonalDICOMViewer-1.9.3-android-3d-release.apk"
   },
   social: {
     facebook:  "https://www.facebook.com/share/1HNQPsLXmi/",
@@ -2583,7 +2615,7 @@ ar: {
   hero_title:'أدوات أشعة تعمل بالطريقة التي يعمل بها <span class="grad">أطباء الأشعة</span>.',
   hero_lead:"أنا حسن، طبيب أشعة أبني البرامج التي تمنيت دائمًا وجودها على اللابتوب والهاتف الخاصين بي — سريعة، مركّزة، مجانية، وتعمل بالكامل دون إنترنت، على ويندوز وأندرويد. لا محطات عمل ثقيلة، ولا تراخيص بأسعار فلكية.",
   hero_cta1:"حمّل Personal DICOM Viewer", hero_cta2:"اكتشف المميزات",
-  chip_free:"مجاني بالكامل", chip_offline:"يعمل دون إنترنت", chip_light:"خفيف وسريع", chip_windows:"Windows 10 / 11 x64 · v1.9.8", chip_android:"تطبيق أندرويد · v1.9.3",
+  chip_free:"مجاني بالكامل", chip_offline:"يعمل دون إنترنت", chip_light:"خفيف وسريع", chip_windows:"Windows 10 / 11 x64 · v1.9.9", chip_android:"تطبيق أندرويد · v1.9.3",
   preset_soft:"الأنسجة الرخوة", preset_bone:"العظام", preset_lung:"الرئة", preset_airway:"مجرى الهواء", preset_custom:"مخصص",
   wl_level:"مستوى النافذة", wl_width:"عرض النافذة",
   feat_title:"كل ما تحتاجه لقراءة أي فحص، في أي مكان",
@@ -2618,6 +2650,19 @@ ar: {
   f2_f:"<b>وضع القسطرة / تصوير الشرايين (Cath Lab)</b> يعمل تلقائيًا مع فحوصات <code>XA</code>/<code>RF</code> — تشغيل سينمائي بالحركة البطيئة حتى 1 إطار/ثانية لمتابعة امتلاء الصبغة، مع <b>شبكة Runs Grid</b> تعرض كل تشغيلات الفحص",
   f3_f:"<b>قياسات QCA للقسطرة القلبية:</b> عايِر على القسطرة نفسها (أحجام <code>5F</code>–<code>8F</code> جاهزة)، وقِس قطر الشريان المرجعي وأضيق قطر للتجويف، فتحصل على <b>نسبة تضيق القطر والمساحة ٪</b> وطول الآفة لاختيار الدعامة وزاوية التفرع — مع ملخص جاهز للنسخ في تقريرك",
   m_qca:"تضيق QCA ‏%DS / %AS", m_cathlab:"القسطرة / تصوير الشرايين", m_lan:"الاستقبال من الجهاز (LAN)",
+  f1_h:"<b>أرسل الفحص إلى هاتفك برمز QR</b> — خيار <code>PACS → Send to Mobile (LAN Push QR)</code> يشاركه عبر شبكتك المحلية، وخيار <code>Send Study (C-STORE SCU)</code> يدفعه إلى PACS أو محطة عمل أخرى؛ و<b>مركز PACS الموحّد</b> يُبقي قائمة عمل LAN/Orthanc محدّثة تلقائيًا (<code>30s</code>/<code>60s</code>) بجانب Remote PACS",
+  f3_g:"<b>حاسبات تخصصية تتبع الفحص:</b> الكشف الذكي عن الملف الإكلينيكي يُظهر الأدوات المناسبة، مع حاسبات مبوّبة لـ<b>المخ والأعصاب</b> و<b>البروستاتا / الحوض / النساء والتوليد</b> و<b>الجسم / الكبد / CT</b> و<b>العضلات والعظام / العمود الفقري</b>",
+  f4_f:"<b>التقارير مرتبطة بالفحص:</b> اربط تقارير <code>DOCX</code> أو <code>PDF</code> أو <code>TXT</code> بالفحص (<code>Tools → Study Reports…</code>) واعثر عليها فورًا في أي وقت — وقياساتك تُحفظ لكل فحص أيضًا، فإعادة فتحه تكمل من حيث توقفت",
+  m_reports:"مرفقات التقارير", m_qr:"الإرسال إلى الهاتف (QR)", m_calc:"الحاسبات التخصصية",
+  v199_title:"التقارير ومركز PACS والحاسبات التخصصية",
+  v199_added:"أُضيف", v199_improved:"تحسينات", v199_fixed:"إصلاحات",
+  v199_a1:"<b>تقريرك يسافر مع الفحص:</b> اربط تقارير <code>DOCX</code> و<code>PDF</code> و<code>TXT</code> بالفحص (<code>Tools → Study Reports…</code>) — تُكتشف تلقائيًا لكل فحص وتُقرأ في مكانها، و<b>قياساتك تُحفظ لكل فحص</b>، فإعادة فتح الحالة تكمل بالضبط من حيث توقفت.",
+  v199_a2:"<b>أرسل الفحوصات للخارج، لا للداخل فقط:</b> ادفع فحصًا إلى PACS أو محطة عمل أخرى (<code>PACS → Send Study (C-STORE SCU)…</code>)، أو <b>أرسله إلى هاتفك</b> عبر الشبكة المحلية — امسح رمز QR (<code>PACS → Send to Mobile (LAN Push QR)…</code>) فيصبح الفحص على هاتفك، دون كابلات أو سحابة.",
+  v199_a3:"<b>مركز PACS واحد:</b> بطاقة <code>PACS</code> في شاشة البداية تضم الآن <b>LAN / Orthanc (Worklist)</b> — مع تحديث تلقائي (<code>Off</code> / <code>30s</code> / <code>60s</code>) واختيار فولدر الاستقبال ومؤشر حالة مباشر — بجانب <b>Remote PACS</b>، مع تلميحات وصفية على بطاقات الشاشة الرئيسية الست كلها.",
+  v199_a4:"<b>حاسبات تتبع الحالة:</b> الكشف الذكي عن الملف الإكلينيكي يتعرّف على نوع الفحص ويُظهر أدوات التخصص المناسبة، مع <b>حاسبات تخصصية</b> مبوّبة لـ<b>المخ والأعصاب</b> و<b>البروستاتا / الحوض / النساء والتوليد</b> و<b>الجسم / الكبد / CT</b> و<b>العضلات والعظام / العمود الفقري</b>.",
+  v199_a5:"<b>اعرف دائمًا متى يصدر إصدار أحدث:</b> خيار <code>Help → Check for Updates…</code> يتحقق من GitHub Releases نيابة عنك، مع فحص هادئ اختياري عند بدء التشغيل؛ وخمسة خطوط مدمجة (Inter وIBM Plex Sans وNoto Sans وRoboto وSource Sans 3) تتبدّل فورًا من <code>Settings → Typography</code>؛ ومتصفح السلاسل ينطوي إلى شريط رفيع (<code>Ctrl+Shift+S</code>) مع زر عائم <code>✕ Exit Fullscreen</code> عندما تحتاج كل بكسل للصورة.",
+  v199_i1:"<b>مساحة عمل أنظف وأهدأ:</b> تجديد عصري لواجهة Fluent في الوضعين الداكن والفاتح — بطاقات إعدادات مجمّعة وأزرار وحقول وأشرطة تمرير وتلميحات محدّثة — مع عرض رمادي أكثر سلاسة وشريط جانبي افتراضي أكثر إحكامًا وشاشة بدء واحدة موحّدة، ووضع القسطرة منظّف بحيث تبقى أدوات تصوير الشرايين التي تحتاجها فقط في مرمى بصرك.",
+  v199_b1:"<b>القياسات تبقى على إطارها:</b> قياسات السينما وتصوير الشرايين أصبحت مقصورة على الإطار الذي رسمتها عليه بدل أن تنتشر عبر التشغيل كله؛ وتبويبات الحاسبات التخصصية تمرّر بسلاسة دون قصّ؛ وانتقل خيارا <code>Receive from Modality</code> و<code>Send to Mobile</code> إلى قائمة <code>PACS</code> حيث تتوقعهما.",
   v198_title:"قياسات القسطرة وQCA، ووضع تصوير الشرايين، والاستقبال المباشر من الجهاز",
   v198_added:"أُضيف", v198_fixed:"إصلاحات",
   v198_a1:"<b>لوحة قياسات QCA</b> (<code>Tools → Cath Lab / QCA Tools…</code>): عايِر على القسطرة نفسها (<code>5F</code>/<code>6F</code>/<code>7F</code>/<code>8F</code> أو حجم مخصص)، وقِس قطر الشريان المرجعي (<code>RVD</code>) وأضيق قطر للتجويف (<code>MLD</code>)، فتُحسب لك <b>نسبة تضيق القطر (%DS)</b> و<b>نسبة تضيق المساحة التقديرية (%AS)</b> — إضافة إلى طول الآفة بالمليمتر لاختيار الدعامة، وزاوية التفرع، و<b>نسخ ملخص QCA</b> لتقريرك.",
@@ -2632,8 +2677,8 @@ ar: {
   dl_kicker:"التحميل",
   dl_sub:"مجاني للأبد — لا اشتراكات، لا رسوم ترخيص، لا دفع لفتح المميزات الأساسية. ثبّته على ويندوز أو على هاتف/تابلت أندرويد، وسيعمل بالكامل دون إنترنت على أجهزة عادية.",
   dl_btn:"التحميل لويندوز", dl_btn_android:"التحميل لأندرويد",
-  dl_note:"التحميلات الرسمية مستضافة على GitHub Releases — مثبّت ويندوز v1.9.8 وتطبيق أندرويد v1.9.3 (APK). حمّل من هذه الروابط فقط.",
-  req_os:"<b>Windows 10 / 11</b> ‏(64-bit) — v1.9.8",
+  dl_note:"التحميلات الرسمية مستضافة على GitHub Releases — مثبّت ويندوز v1.9.9 وتطبيق أندرويد v1.9.3 (APK). حمّل من هذه الروابط فقط.",
+  req_os:"<b>Windows 10 / 11</b> ‏(64-bit) — v1.9.9",
   req_android:"هاتف أو تابلت <b>أندرويد</b> — v1.9.3",
   req_offline:"<b>يعمل دون إنترنت بالكامل</b> — لا حاجة للاتصال بعد التثبيت",
   req_light:"<b>خفيف</b> — يعمل بسلاسة على اللابتوبات وأجهزة أندرويد العادية",
@@ -2735,7 +2780,7 @@ de: {
   hero_title:'Radiologie-Werkzeuge, die so arbeiten wie <span class="grad">Radiologen</span>.',
   hero_lead:"Ich bin Hassan Eldahrawi, Radiologe, und baue die Software, die ich mir immer auf meinem eigenen Laptop und Handy gewünscht habe — schnell, fokussiert, kostenlos und komplett offline, für Windows und Android. Keine schweren Workstations, keine astronomischen Lizenzen.",
   hero_cta1:"Personal DICOM Viewer holen", hero_cta2:"Funktionen entdecken",
-  chip_free:"100 % kostenlos", chip_offline:"Funktioniert offline", chip_light:"Leichtgewichtig", chip_windows:"Windows 10 / 11 x64 · v1.9.8", chip_android:"Android-App · v1.9.3",
+  chip_free:"100 % kostenlos", chip_offline:"Funktioniert offline", chip_light:"Leichtgewichtig", chip_windows:"Windows 10 / 11 x64 · v1.9.9", chip_android:"Android-App · v1.9.3",
   preset_soft:"Weichteil", preset_bone:"Knochen", preset_lung:"Lunge", preset_airway:"Atemwege", preset_custom:"Benutzerdefiniert",
   wl_level:"Fensterlage", wl_width:"Fensterbreite",
   feat_title:"Alles, was Sie zum Befunden brauchen — überall",
@@ -2770,6 +2815,19 @@ de: {
   f2_f:"<b>Herzkatheter-/Angiografie-Modus</b> schaltet sich bei <code>XA</code>/<code>RF</code>-Serien automatisch ein — Cine in Zeitlupe bis 1 fps, um die Kontrastfüllung zu verfolgen, plus <b>Runs Grid</b> mit allen Serien der Untersuchung",
   f3_f:"<b>QCA-Messungen fürs Herzkatheterlabor:</b> am Katheter kalibrieren (<code>5F</code>–<code>8F</code>-Presets), Referenz- und minimalen Lumendurchmesser messen und <b>% Durchmesser- und Flächenstenose</b>, Läsionslänge für die Stentwahl und Bifurkationswinkel erhalten — mit kopierfertiger Zusammenfassung für den Befund",
   m_qca:"QCA-Stenose %DS / %AS", m_cathlab:"Herzkatheter / Angiografie", m_lan:"Von Modalität empfangen (LAN)",
+  f1_h:"<b>Untersuchung per QR-Code aufs Handy senden</b> — <code>PACS → Send to Mobile (LAN Push QR)</code> teilt sie über Ihr lokales Netzwerk, und <code>Send Study (C-STORE SCU)</code> schiebt sie an ein anderes PACS oder eine Workstation; der einheitliche <b>PACS-Hub</b> hält Ihre LAN-/Orthanc-Worklist automatisch aktuell (<code>30s</code>/<code>60s</code>), direkt neben Remote PACS",
+  f3_g:"<b>Fachrechner, die der Untersuchung folgen:</b> Die intelligente klinische Profilerkennung zeigt die passenden Werkzeuge, mit Rechnern in Tabs für <b>Neuro / Gehirn</b>, <b>Prostata / Becken / Geburtshilfe</b>, <b>Körper / Leber / CT</b> und <b>MSK / Wirbelsäule</b>",
+  f4_f:"<b>Befunde an der Untersuchung:</b> <code>DOCX</code>-, <code>PDF</code>- oder <code>TXT</code>-Befunde mit einer Untersuchung verknüpfen (<code>Tools → Study Reports…</code>) und sofort wiederfinden — auch Ihre Messungen werden pro Untersuchung gespeichert, sodass es beim erneuten Öffnen genau dort weitergeht",
+  m_reports:"Befund-Anhänge", m_qr:"Ans Handy senden (QR)", m_calc:"Fachrechner",
+  v199_title:"Befunde, PACS-Hub & Fachrechner",
+  v199_added:"Hinzugefügt", v199_improved:"Verbessert", v199_fixed:"Behoben",
+  v199_a1:"<b>Ihr Befund reist mit der Untersuchung:</b> <code>DOCX</code>-, <code>PDF</code>- und <code>TXT</code>-Befunde an eine Untersuchung hängen (<code>Tools → Study Reports…</code>) — sie werden pro Untersuchung automatisch erkannt und direkt gelesen, und Ihre <b>Messungen werden pro Untersuchung gespeichert</b>, sodass es beim erneuten Öffnen genau dort weitergeht, wo Sie aufgehört haben.",
+  v199_a2:"<b>Untersuchungen auch senden, nicht nur empfangen:</b> eine Untersuchung an ein anderes PACS oder eine Workstation schieben (<code>PACS → Send Study (C-STORE SCU)…</code>) oder <b>aufs Handy senden</b> über das lokale Netzwerk — QR-Code scannen (<code>PACS → Send to Mobile (LAN Push QR)…</code>) und die Untersuchung ist auf Ihrem Handy, ohne Kabel oder Cloud.",
+  v199_a3:"<b>Ein PACS-Hub:</b> Die <code>PACS</code>-Karte auf dem Startbildschirm enthält jetzt <b>LAN / Orthanc (Worklist)</b> — mit Auto-Aktualisierung (<code>Off</code> / <code>30s</code> / <code>60s</code>), eigenem Empfangsordner und Live-Status — neben <b>Remote PACS</b>, mit hilfreichen Tooltips auf allen sechs Karten des Startbildschirms.",
+  v199_a4:"<b>Rechner, die dem Fall folgen:</b> Die intelligente klinische Profilerkennung erkennt den Untersuchungstyp und zeigt die passenden Fachwerkzeuge, mit <b>Fachrechnern</b> in Tabs für <b>Neuro / Gehirn</b>, <b>Prostata / Becken / Geburtshilfe</b>, <b>Körper / Leber / CT</b> und <b>MSK / Wirbelsäule</b>.",
+  v199_a5:"<b>Immer wissen, wenn es eine neuere Version gibt:</b> <code>Help → Check for Updates…</code> prüft GitHub Releases für Sie, auf Wunsch auch leise beim Start; fünf mitgelieferte Schriften (Inter, IBM Plex Sans, Noto Sans, Roboto, Source Sans 3) wechseln sofort unter <code>Settings → Typography</code>; und der Serien-Navigator klappt zu einer schmalen Leiste ein (<code>Ctrl+Shift+S</code>), mit schwebender <code>✕ Exit Fullscreen</code>-Pille, wenn jedes Pixel dem Bild gehören soll.",
+  v199_i1:"<b>Ein saubererer, ruhigerer Arbeitsbereich:</b> modernes Fluent-UI-Redesign in dunklem und hellem Theme — gruppierte Einstellungskarten, aufgefrischte Buttons, Eingaben, Scrollbalken und Tooltips — mit glatterer Graustufen-Darstellung, kompakterer Standard-Seitenleiste, einem einheitlichen Startbildschirm und aufgeräumtem Herzkatheter-Modus, in dem nur die Angiografie-Werkzeuge sichtbar bleiben, die Sie brauchen.",
+  v199_b1:"<b>Messungen bleiben auf ihrem Bild:</b> Cine- und Angiografie-Messungen gelten jetzt nur für das Bild, auf dem Sie sie gezeichnet haben, statt über die ganze Serie zu laufen; die Fachrechner-Tabs scrollen sauber ohne Abschneiden; und <code>Receive from Modality</code> / <code>Send to Mobile</code> sind ins <code>PACS</code>-Menü umgezogen, wo Sie sie erwarten.",
   v198_title:"Herzkatheter- & QCA-Messungen, Angiografie-Modus & direkter Modalitätsempfang",
   v198_added:"Hinzugefügt", v198_fixed:"Behoben",
   v198_a1:"<b>QCA-Messpanel</b> (<code>Tools → Cath Lab / QCA Tools…</code>): direkt am Katheter kalibrieren (<code>5F</code>/<code>6F</code>/<code>7F</code>/<code>8F</code> oder benutzerdefiniert), Referenzgefäßdurchmesser (<code>RVD</code>) und minimalen Lumendurchmesser (<code>MLD</code>) messen — <b>% Durchmesserstenose (%DS)</b> und geschätzte <b>% Flächenstenose (%AS)</b> werden für Sie berechnet, dazu Läsionslänge in mm für die Stentwahl, Bifurkationswinkel und <b>Copy QCA Summary</b> für den Befund.",
@@ -2784,8 +2842,8 @@ de: {
   dl_kicker:"Download",
   dl_sub:"Für immer kostenlos — keine Abos, keine Lizenzgebühren, keine Zahlung zum Freischalten der Kernfunktionen. Installieren Sie ihn unter Windows oder auf Ihrem Android-Handy/Tablet — er läuft komplett offline auf gewöhnlichen Geräten.",
   dl_btn:"Für Windows herunterladen", dl_btn_android:"Für Android herunterladen",
-  dl_note:"Die offiziellen Downloads werden über GitHub Releases bereitgestellt — Windows-Installationsprogramm v1.9.8 und Android v1.9.3 (APK). Laden Sie nur über diese Links herunter.",
-  req_os:"<b>Windows 10 / 11</b> (64-Bit) — v1.9.8",
+  dl_note:"Die offiziellen Downloads werden über GitHub Releases bereitgestellt — Windows-Installationsprogramm v1.9.9 und Android v1.9.3 (APK). Laden Sie nur über diese Links herunter.",
+  req_os:"<b>Windows 10 / 11</b> (64-Bit) — v1.9.9",
   req_android:"<b>Android</b>-Handy oder -Tablet — v1.9.3",
   req_offline:"<b>Komplett offline</b> — nach der Installation kein Internet nötig",
   req_light:"<b>Leichtgewichtig</b> — läuft flüssig auf normalen Laptops und Android-Geräten",
@@ -2887,7 +2945,7 @@ fr: {
   hero_title:'Des outils de radiologie qui travaillent comme les <span class="grad">radiologues</span>.',
   hero_lead:"Je suis Hassan Eldahrawi, radiologue, et je construis les logiciels que j'ai toujours souhaité avoir sur mon propre portable et mon téléphone — rapides, ciblés, gratuits et entièrement hors ligne, sur Windows et Android. Ni stations de travail lourdes, ni licences astronomiques.",
   hero_cta1:"Obtenir Personal DICOM Viewer", hero_cta2:"Découvrir les fonctions",
-  chip_free:"100 % gratuit", chip_offline:"Fonctionne hors ligne", chip_light:"Léger", chip_windows:"Windows 10 / 11 x64 · v1.9.8", chip_android:"Application Android · v1.9.3",
+  chip_free:"100 % gratuit", chip_offline:"Fonctionne hors ligne", chip_light:"Léger", chip_windows:"Windows 10 / 11 x64 · v1.9.9", chip_android:"Application Android · v1.9.3",
   preset_soft:"Tissus mous", preset_bone:"Os", preset_lung:"Poumon", preset_airway:"Voies aériennes", preset_custom:"Personnalisé",
   wl_level:"Niveau de fenêtre", wl_width:"Largeur de fenêtre",
   feat_title:"Tout ce qu'il faut pour lire un examen, partout",
@@ -2922,6 +2980,19 @@ fr: {
   f2_f:"<b>Mode cathétérisme / angiographie</b> qui s'active automatiquement pour les séries <code>XA</code>/<code>RF</code> — ciné au ralenti jusqu'à 1 ips pour suivre le remplissage du produit de contraste, plus une <b>grille Runs Grid</b> de toutes les séries de l'examen",
   f3_f:"<b>Mesures QCA de cathétérisme :</b> calibrez sur le cathéter (préréglages <code>5F</code>–<code>8F</code>), mesurez le diamètre de référence et le diamètre luminal minimal, et obtenez <b>le % de sténose en diamètre et en surface</b>, la longueur de lésion pour le choix du stent et l'angle de bifurcation — avec un résumé prêt à copier dans votre compte rendu",
   m_qca:"Sténose QCA %DS / %AS", m_cathlab:"Cathétérisme / Angiographie", m_lan:"Réception depuis la modalité (LAN)",
+  f1_h:"<b>Envoyez un examen sur votre téléphone par QR</b> — <code>PACS → Send to Mobile (LAN Push QR)</code> le partage sur votre réseau local, et <code>Send Study (C-STORE SCU)</code> l'envoie vers un autre PACS ou une station ; le <b>hub PACS unifié</b> garde votre worklist LAN/Orthanc à jour automatiquement (<code>30s</code>/<code>60s</code>), à côté de Remote PACS",
+  f3_g:"<b>Des calculateurs de spécialité qui suivent l'examen :</b> la détection intelligente du profil clinique affiche les bons outils, avec des calculateurs par onglets pour <b>Neuro / Cerveau</b>, <b>Prostate / Pelvis / Obstétrique</b>, <b>Corps / Foie / CT</b> et <b>MSK / Rachis</b>",
+  f4_f:"<b>Comptes rendus attachés à l'examen :</b> liez des comptes rendus <code>DOCX</code>, <code>PDF</code> ou <code>TXT</code> à un examen (<code>Tools → Study Reports…</code>) et retrouvez-les instantanément — vos mesures sont aussi enregistrées par examen, la réouverture reprend donc exactement où vous vous étiez arrêté",
+  m_reports:"Comptes rendus joints", m_qr:"Envoyer au mobile (QR)", m_calc:"Calculateurs de spécialité",
+  v199_title:"Comptes rendus, hub PACS & calculateurs de spécialité",
+  v199_added:"Ajouté", v199_improved:"Amélioré", v199_fixed:"Corrigé",
+  v199_a1:"<b>Votre compte rendu voyage avec l'examen :</b> attachez des comptes rendus <code>DOCX</code>, <code>PDF</code> et <code>TXT</code> à un examen (<code>Tools → Study Reports…</code>) — ils sont détectés automatiquement par examen et lisibles sur place, et vos <b>mesures sont enregistrées par examen</b>, la réouverture d'un cas reprend donc exactement où vous vous étiez arrêté.",
+  v199_a2:"<b>Envoyez aussi les examens, pas seulement recevez-les :</b> poussez un examen vers un autre PACS ou une station (<code>PACS → Send Study (C-STORE SCU)…</code>), ou <b>envoyez-le sur votre téléphone</b> via le réseau local — scannez le QR code (<code>PACS → Send to Mobile (LAN Push QR)…</code>) et l'examen est sur votre mobile, sans câble ni cloud.",
+  v199_a3:"<b>Un seul hub PACS :</b> la carte <code>PACS</code> de l'écran de démarrage regroupe désormais <b>LAN / Orthanc (Worklist)</b> — actualisation automatique (<code>Off</code> / <code>30s</code> / <code>60s</code>), dossier de réception au choix et pastille de statut en direct — à côté de <b>Remote PACS</b>, avec des infobulles descriptives sur les six cartes de l'écran d'accueil.",
+  v199_a4:"<b>Des calculateurs qui suivent le cas :</b> la détection intelligente du profil clinique reconnaît le type d'examen et affiche les outils de spécialité adaptés, avec des <b>calculateurs de spécialité</b> par onglets pour <b>Neuro / Cerveau</b>, <b>Prostate / Pelvis / Obstétrique</b>, <b>Corps / Foie / CT</b> et <b>MSK / Rachis</b>.",
+  v199_a5:"<b>Sachez toujours quand une version plus récente existe :</b> <code>Help → Check for Updates…</code> vérifie GitHub Releases pour vous, avec vérification discrète optionnelle au démarrage ; cinq polices intégrées (Inter, IBM Plex Sans, Noto Sans, Roboto, Source Sans 3) basculent instantanément dans <code>Settings → Typography</code> ; et le navigateur de séries se replie en rail fin (<code>Ctrl+Shift+S</code>), avec une pastille flottante <code>✕ Exit Fullscreen</code> quand chaque pixel doit servir à l'image.",
+  v199_i1:"<b>Un espace de travail plus propre et plus calme :</b> refonte Fluent UI moderne en thèmes sombre et clair — cartes de réglages groupées, boutons, champs, barres de défilement et infobulles rafraîchis — avec un rendu en niveaux de gris plus doux, une barre latérale par défaut plus compacte, un seul écran de démarrage unifié, et un mode cathétérisme désencombré où seuls les outils d'angiographie nécessaires restent visibles.",
+  v199_b1:"<b>Les mesures restent sur leur image :</b> les mesures ciné et angiographie sont désormais limitées à l'image où vous les avez tracées au lieu de déborder sur toute la série ; les onglets des calculateurs défilent proprement sans rognage ; et <code>Receive from Modality</code> / <code>Send to Mobile</code> ont rejoint le menu <code>PACS</code>, là où vous les attendez.",
   v198_title:"Mesures de cathétérisme & QCA, mode angiographie & réception directe depuis la modalité",
   v198_added:"Ajouté", v198_fixed:"Corrigé",
   v198_a1:"<b>Panneau de mesures QCA</b> (<code>Tools → Cath Lab / QCA Tools…</code>) : calibrez sur le cathéter lui-même (<code>5F</code>/<code>6F</code>/<code>7F</code>/<code>8F</code> ou personnalisé), mesurez le diamètre vasculaire de référence (<code>RVD</code>) et le diamètre luminal minimal (<code>MLD</code>), et le <b>% de sténose en diamètre (%DS)</b> ainsi que le <b>% de sténose en surface estimé (%AS)</b> sont calculés pour vous — plus la longueur de lésion en mm pour le choix du stent, l'angle de bifurcation et <b>Copy QCA Summary</b> pour votre compte rendu.",
@@ -2936,8 +3007,8 @@ fr: {
   dl_kicker:"Téléchargement",
   dl_sub:"Gratuit pour toujours — aucun abonnement, aucun frais de licence, aucun paiement pour débloquer les fonctions essentielles. Installez-le sur Windows ou sur votre téléphone/tablette Android, et il fonctionne entièrement hors ligne sur des appareils ordinaires.",
   dl_btn:"Télécharger pour Windows", dl_btn_android:"Télécharger pour Android",
-  dl_note:"Les téléchargements officiels sont hébergés sur GitHub Releases — l'installeur Windows v1.9.8 et Android v1.9.3 (APK). Téléchargez uniquement depuis ces liens.",
-  req_os:"<b>Windows 10 / 11</b> (64 bits) — v1.9.8",
+  dl_note:"Les téléchargements officiels sont hébergés sur GitHub Releases — l'installeur Windows v1.9.9 et Android v1.9.3 (APK). Téléchargez uniquement depuis ces liens.",
+  req_os:"<b>Windows 10 / 11</b> (64 bits) — v1.9.9",
   req_android:"Téléphone ou tablette <b>Android</b> — v1.9.3",
   req_offline:"<b>Entièrement hors ligne</b> — aucun internet requis après l'installation",
   req_light:"<b>Léger</b> — fluide sur les portables et appareils Android ordinaires",
