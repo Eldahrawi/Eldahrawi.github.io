@@ -5,18 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="Radiology AI tools by Hassan Eldahrawi, diagnostic radiologist: a free offline DICOM viewer for Windows and Android with PACS, 3D volume rendering and MPR, plus radiology reporting and AI programs." />
-<meta name="keywords" content="free DICOM viewer, DICOM viewer Windows, DICOM viewer Android, PACS viewer, DICOMweb, DIMSE, cath lab, angiography, QCA measurements, coronary stenosis, DICOM C-STORE receiver and sender, send DICOM to mobile QR, study report attachments, specialty calculators, PACS worklist, cine playback, calcium Agatston score, image fusion, 3D volume rendering, MPR, radiology AI tools, radiology software, medical imaging viewer, Hassan Eldahrawi" />
+<meta name="keywords" content="free DICOM viewer, DICOM viewer Windows, DICOM viewer Android, PACS viewer, DICOMweb, DIMSE, cath lab, angiography, QCA measurements, coronary stenosis, DICOM C-STORE receiver and sender, send DICOM to mobile QR, study report attachments, specialty calculators, PACS worklist, cine playback, calcium Agatston score, image fusion, 3D volume rendering, MPR, radiology AI tools, radiology software, medical imaging viewer, Hassan Eldahrawi, Hassan Eldhrawy, Eldahrawi DICOM Viewer, Personal DICOM Viewer" />
 <meta name="author" content="Hassan Eldahrawi" />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#00030f" />
-<!-- TODO at publish: replace the canonical + og:url placeholders with the real domain (item 3, deferred),
-     and add an og:image (1200x630) once real screenshots arrive (items 1/9). -->
-<link rel="canonical" href="./" />
+<!-- Canonical + og:url point at the primary site so the GitHub Pages mirror
+     (eldahrawi.github.io) consolidates ranking signals here instead of competing.
+     Still TODO: add an og:image (1200x630) once real screenshots arrive (items 1/9). -->
+<link rel="canonical" href="https://radiologyaisolutions.pages.dev/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Radiology AI tools" />
 <meta property="og:title" content="Radiology AI tools — Hassan Eldahrawi" />
 <meta property="og:description" content="A free offline DICOM viewer for Windows and Android with PACS, 3D volume rendering and MPR — plus radiology reporting and AI programs, built by a diagnostic radiologist." />
-<meta property="og:url" content="./" />
+<meta property="og:url" content="https://radiologyaisolutions.pages.dev/" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Radiology AI tools — Hassan Eldahrawi" />
 <meta name="twitter:description" content="Free DICOM viewer for Windows and Android, PACS, 3D volume rendering, MPR, and radiology AI tools by a diagnostic radiologist." />
@@ -28,13 +29,19 @@
   "@graph": [
     {
       "@type": "WebSite",
+      "@id": "https://radiologyaisolutions.pages.dev/#website",
+      "url": "https://radiologyaisolutions.pages.dev/",
       "name": "Radiology AI tools",
       "description": "Radiology software and AI tools built by diagnostic radiologist Hassan Eldahrawi.",
-      "inLanguage": ["en", "ar", "de", "fr"]
+      "inLanguage": ["en", "ar", "de", "fr"],
+      "publisher": { "@id": "https://radiologyaisolutions.pages.dev/#person" }
     },
     {
       "@type": "Person",
+      "@id": "https://radiologyaisolutions.pages.dev/#person",
+      "url": "https://radiologyaisolutions.pages.dev/",
       "name": "Hassan Eldahrawi",
+      "alternateName": "Hassan Eldhrawy",
       "jobTitle": "Diagnostic radiologist",
       "description": "Diagnostic radiology doctor interested in AI tools, building radiology software from inside the reading room.",
       "knowsAbout": ["Diagnostic radiology", "DICOM", "PACS", "Medical imaging AI", "3D volume rendering"],
@@ -46,13 +53,16 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://radiologyaisolutions.pages.dev/#personal-dicom-viewer",
+      "url": "https://radiologyaisolutions.pages.dev/",
       "name": "Personal DICOM Viewer",
+      "alternateName": "Eldahrawi DICOM Viewer",
       "applicationCategory": "MedicalApplication",
       "operatingSystem": "Windows 10, Windows 11, Android",
       "softwareVersion": "1.9.9",
       "downloadUrl": "https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.9/DICOMViewer-1.9.9-setup.exe",
       "description": "Free, fully offline DICOM viewer for Windows and Android: open files, folders, ZIP and CD/DVD, connect to PACS via DIMSE and DICOMweb, 3D volume rendering with 11 CT presets, Thick-Slab MPR, 3D Pick, specialty measurements (LLD, HKA, Böhler, Cobb, CTR, vessel stenosis, ellipsoid volume, calcium volume & Agatston score, cath lab QCA measurements with %DS/%AS stenosis), Cath Lab/Angiography mode for XA/RF with slow-motion cine and Runs Grid, direct modality LAN receiver (DICOM C-STORE SCP) with setup wizard, send studies via C-STORE SCU and LAN Push to mobile by QR code, unified PACS hub (LAN/Orthanc worklist with auto-refresh + Remote PACS), study report attachments (DOCX/PDF/TXT) with measurements saved per study, smart clinical profile detection with specialty calculators (Neuro/Brain, Prostate/Pelvis/OB, Body/Liver/CT, MSK/Spine), in-app update checker, cine playback with anonymized GIF/MP4 export, image fusion overlay (PET/CT, MRI T2/DWI), open DICOM ZIP from URL, manual pixel calibration with catheter presets, and a first-run Quick-Start & Shortcuts Guide (F1). Windows v1.9.9, Android v1.9.3.",
-      "author": { "@type": "Person", "name": "Hassan Eldahrawi" },
+      "author": { "@type": "Person", "@id": "https://radiologyaisolutions.pages.dev/#person", "name": "Hassan Eldahrawi" },
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "featureList": "PACS hub (LAN/Orthanc worklist auto-refresh, Remote PACS, DIMSE & DICOMweb), send study C-STORE SCU, LAN Push to mobile QR, study report attachments DOCX/PDF/TXT, measurements saved per study, smart clinical profile, specialty calculators (Neuro, Prostate/OB, Body/Liver, MSK/Spine), in-app update checker, 5 bundled fonts, Cath Lab/Angiography mode (XA/RF), QCA measurements (RVD, MLD, %DS, %AS, lesion length, bifurcation angle), Runs Grid overview, direct modality LAN receiver (C-STORE SCP) with setup wizard, open DICOM ZIP from URL, pdv:// links, 3D volume rendering, 11 CT presets, Thick-Slab MPR, 3D Pick, cine playback (Loop/Bounce) with anonymized GIF/MP4 export, image fusion overlay, specialty measurements, calcium volume & Agatston score, manual pixel calibration, Spine/Rib Stamp, Key Images saved per study with batch anonymized PNG export, Quick-Start & Shortcuts Guide (F1), works offline"
     },

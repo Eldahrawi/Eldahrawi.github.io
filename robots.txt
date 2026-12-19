@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://radiologyaisolutions.pages.dev/sitemap.xml
