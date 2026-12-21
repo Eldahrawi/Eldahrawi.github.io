@@ -587,14 +587,17 @@
   .principles div:hover::after{opacity:1}
   .principles b{display:block;font-size:15.5px;margin-bottom:7px}
   .principles span{color:var(--muted);font-size:13.5px;line-height:1.55}
-  .contact textarea,.contact input[type=email]{
+  .start-note{color:var(--muted);font-size:15.5px;line-height:1.65;margin:26px 0 0;max-width:52em}
+  .start-note b{color:var(--ink)}
+  .start-cta{margin-top:22px}
+  .contact .field{margin-top:16px}
+  .contact textarea{
     width:100%;min-height:130px;resize:vertical;border-radius:16px;padding:18px;
     background:rgba(0,3,20,.75);border:1px solid var(--line);color:var(--ink);
     font:inherit;font-size:15.5px;line-height:1.6;transition:border-color .2s,box-shadow .2s;
   }
-  .contact textarea:focus,.contact input[type=email]:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(56,214,245,.2)}
-  .contact textarea::placeholder,.contact input[type=email]::placeholder{color:var(--faint)}
-  .contact input[type=email]{min-height:0;margin-top:14px}
+  .contact textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(56,214,245,.2)}
+  .contact textarea::placeholder{color:var(--faint)}
   .contact-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:18px}
   .copied{color:var(--teal);font-weight:700;font-size:14px;opacity:0;transition:opacity .3s}
   .copied.show{opacity:1}
@@ -988,6 +991,42 @@
       </div>
     </div>
 
+
+    <section id="start" style="padding-top:6px;padding-bottom:54px">
+      <div class="sec-head reveal" style="margin-bottom:30px">
+        <h2 data-i18n="start_title">Start in 3 steps</h2>
+        <p data-i18n="start_sub">Personal DICOM Viewer, from download to your first study:</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="num" aria-hidden="true">1</div>
+          <h3 data-i18n="start1_t">Download</h3>
+          <p data-i18n="start1_d">Windows 10/11 (v1.9.9) or Android (v1.9.3), free from the official GitHub Releases linked below.</p>
+        </article>
+        <article class="step reveal">
+          <div class="num" aria-hidden="true">2</div>
+          <h3 data-i18n="start2_t">Install and open</h3>
+          <p data-i18n="start2_d">No account, no license key — fully offline after installation.</p>
+        </article>
+        <article class="step reveal">
+          <div class="num" aria-hidden="true">3</div>
+          <h3 data-i18n="start3_t">Open your study</h3>
+          <p data-i18n="start3_d">A DICOM file, folder, ZIP or CD/DVD — or connect to PACS. Press F1 for the Quick-Start guide.</p>
+        </article>
+      </div>
+      <p class="start-note reveal" data-i18n="start_note">You don't need to subscribe to use it — subscribing only sends you update emails.</p>
+      <div class="dl-btns start-cta reveal">
+        <a class="btn primary" href="https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.9/DICOMViewer-1.9.9-setup.exe">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19.5h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-i18n="dl_btn">Download for Windows</span>
+        </a>
+        <a class="btn ghost" href="https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v1.9.9/PersonalDICOMViewer-1.9.3-android-3d-release.apk">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m7.5 3.5 1.8 2.6M16.5 3.5l-1.8 2.6" stroke="#22e07a" stroke-width="1.8" stroke-linecap="round"/><path d="M5.5 10a6.5 6.5 0 0 1 13 0z" fill="#22e07a"/><circle cx="9.5" cy="8.1" r="1" fill="#02150a"/><circle cx="14.5" cy="8.1" r="1" fill="#02150a"/><path d="M6 11.5h12V18a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 18z" fill="#22e07a" opacity=".85"/></svg>
+          <span data-i18n="dl_btn_android">Download for Android</span>
+        </a>
+      </div>
+    </section>
+
     <section id="viewer-detail" style="padding-top:10px">
       <div class="sec-head reveal">
         <span class="kicker"><i></i><span>Personal DICOM Viewer</span></span>
@@ -1347,8 +1386,11 @@
         <form id="cmForm" action="https://formspree.io/f/mljnlwne" method="post" novalidate>
           <label class="sr-only" for="cm" data-i18n="contactme_label">Your message</label>
           <textarea id="cm" name="message" required data-i18n-ph="contactme_ph" placeholder="Hello Hassan, I wanted to ask about…"></textarea>
-          <label class="sr-only" for="cmEmail" data-i18n="reply_email_label">Your email (optional, so I can reply)</label>
-          <input type="email" id="cmEmail" name="email" autocomplete="email" inputmode="email" data-i18n-ph="reply_email_ph" placeholder="Your email (optional — so I can reply to you)">
+          <div class="field">
+            <label for="cmEmail" data-i18n="reply_email_label">Email (only if you want a reply)</label>
+            <input type="email" id="cmEmail" name="email" autocomplete="email" inputmode="email"
+                   data-i18n-ph="sub_email_ph" placeholder="you@example.com">
+          </div>
           <input type="hidden" name="_subject" value="Contact — Radiology AI tools">
           <input type="hidden" name="type" value="contact">
           <input type="text" name="_gotcha" id="cmGotcha" style="display:none" tabindex="-1" autocomplete="off">
@@ -1380,8 +1422,11 @@
         <form id="fbForm" action="https://formspree.io/f/mljnlwne" method="post" novalidate>
           <label class="sr-only" for="fb" data-i18n="contact_label">Your feedback</label>
           <textarea id="fb" name="message" required data-i18n-ph="contact_ph" placeholder="e.g. Please add a measurement for… / I noticed that when I…"></textarea>
-          <label class="sr-only" for="fbEmail" data-i18n="reply_email_label">Your email (optional, so I can reply)</label>
-          <input type="email" id="fbEmail" name="email" autocomplete="email" inputmode="email" data-i18n-ph="reply_email_ph" placeholder="Your email (optional — so I can reply to you)">
+          <div class="field">
+            <label for="fbEmail" data-i18n="reply_email_label">Email (only if you want a reply)</label>
+            <input type="email" id="fbEmail" name="email" autocomplete="email" inputmode="email"
+                   data-i18n-ph="sub_email_ph" placeholder="you@example.com">
+          </div>
           <input type="hidden" name="_subject" value="Feedback — Radiology AI tools">
           <input type="text" name="_gotcha" id="fbGotcha" style="display:none" tabindex="-1" autocomplete="off">
           <div class="contact-row">
@@ -2297,9 +2342,11 @@ function initFeedback(){
   var form = document.getElementById("fbForm");
   if (!form) return;
   var ta = document.getElementById("fb");
+  var emailEl = document.getElementById("fbEmail");
   var btn = document.getElementById("fbBtn");
   var msg = document.getElementById("fbMsg");
   ta.addEventListener("input", function(){ ta.removeAttribute("aria-invalid"); });
+  if (emailEl) emailEl.addEventListener("input", function(){ emailEl.removeAttribute("aria-invalid"); });
   form.addEventListener("submit", function(e){
     e.preventDefault();
     var text = ta.value.trim();
@@ -2309,6 +2356,14 @@ function initFeedback(){
       showFormMsg(msg, "fb_error_empty", "error");
       return;
     }
+    var replyEmail = emailEl ? emailEl.value.trim() : "";
+    if (replyEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(replyEmail)){
+      emailEl.setAttribute("aria-invalid", "true");
+      emailEl.focus();
+      showFormMsg(msg, "sub_error", "error");
+      return;
+    }
+    if (emailEl) emailEl.removeAttribute("aria-invalid");
     ta.removeAttribute("aria-invalid");
     btn.disabled = true;
     form.setAttribute("aria-busy", "true");
@@ -2318,14 +2373,15 @@ function initFeedback(){
       headers: {"Content-Type": "application/json", "Accept": "application/json"},
       body: JSON.stringify({
         message: text,
-        email: document.getElementById("fbEmail").value.trim(),
+        email: replyEmail || undefined,
+        _replyto: replyEmail || undefined,
         _subject: "Feedback — Radiology AI tools",
         language: currentLang,
         _gotcha: document.getElementById("fbGotcha").value
       })
     }).then(function(r){
       if (!r.ok) throw new Error(r.status);
-      ta.value = "";
+      ta.value = ""; if (emailEl) emailEl.value = "";
       showFormMsg(msg, "fb_success", "ok");
     }).catch(function(){
       showFormMsg(msg, "fb_error", "error");
@@ -2339,9 +2395,11 @@ function initContact(){
   var form = document.getElementById("cmForm");
   if (!form) return;
   var ta = document.getElementById("cm");
+  var emailEl = document.getElementById("cmEmail");
   var btn = document.getElementById("cmBtn");
   var msg = document.getElementById("cmMsg");
   ta.addEventListener("input", function(){ ta.removeAttribute("aria-invalid"); });
+  if (emailEl) emailEl.addEventListener("input", function(){ emailEl.removeAttribute("aria-invalid"); });
   form.addEventListener("submit", function(e){
     e.preventDefault();
     var text = ta.value.trim();
@@ -2351,6 +2409,14 @@ function initContact(){
       showFormMsg(msg, "cm_error_empty", "error");
       return;
     }
+    var replyEmail = emailEl ? emailEl.value.trim() : "";
+    if (replyEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(replyEmail)){
+      emailEl.setAttribute("aria-invalid", "true");
+      emailEl.focus();
+      showFormMsg(msg, "sub_error", "error");
+      return;
+    }
+    if (emailEl) emailEl.removeAttribute("aria-invalid");
     ta.removeAttribute("aria-invalid");
     btn.disabled = true;
     form.setAttribute("aria-busy", "true");
@@ -2360,7 +2426,8 @@ function initContact(){
       headers: {"Content-Type": "application/json", "Accept": "application/json"},
       body: JSON.stringify({
         message: text,
-        email: document.getElementById("cmEmail").value.trim(),
+        email: replyEmail || undefined,
+        _replyto: replyEmail || undefined,
         _subject: "Contact — Radiology AI tools",
         type: "contact",
         language: currentLang,
@@ -2368,7 +2435,7 @@ function initContact(){
       })
     }).then(function(r){
       if (!r.ok) throw new Error(r.status);
-      ta.value = "";
+      ta.value = ""; if (emailEl) emailEl.value = "";
       showFormMsg(msg, "cm_success", "ok");
     }).catch(function(){
       /* Copy fallback only when sending fails, so the message isn't lost. */
@@ -2633,7 +2700,13 @@ ar: {
   soon_feedback:"أرسل ملاحظاتك",
   contactme_title:"تواصل معي",
   contactme_sub:"أسئلة عن برنامج، أو فكرة تعاون، أو أداة تتمنى وجودها في غرفة القراءة؟ اكتب رسالتك هنا واضغط «إرسال» — ستصل مباشرة إلى بريدي، وأقرأ كل رسالة.",
-  contactme_label:"رسالتك", reply_email_label:"بريدك الإلكتروني (اختياري، حتى أستطيع الرد عليك)", reply_email_ph:"بريدك الإلكتروني (اختياري — حتى أستطيع الرد عليك)", contactme_ph:"مرحبًا حسن، أردت أن أسأل عن…", contactme_copy:"إرسال",
+  contactme_label:"رسالتك", contactme_ph:"مرحبًا حسن، أردت أن أسأل عن…", contactme_copy:"إرسال",
+  start_title:"ابدأ في ٣ خطوات", start_sub:"من التحميل إلى أول دراسة في Personal DICOM Viewer:",
+  start1_t:"حمّل", start1_d:"ويندوز 10/11 (v1.9.9) أو أندرويد (v1.9.3)، مجانًا من إصدارات GitHub الرسمية في الروابط بالأسفل.",
+  start2_t:"ثبّت وافتح", start2_d:"من غير حساب ومن غير مفتاح ترخيص — ويعمل بالكامل دون إنترنت بعد التثبيت.",
+  start3_t:"افتح الدراسة", start3_d:"ملف أو مجلد أو ZIP أو CD/DVD بصيغة DICOM — أو اتصل بـPACS. واضغط F1 لدليل البدء السريع.",
+  start_note:"لا تحتاج إلى الاشتراك لاستخدامه — الاشتراك فقط يرسل لك رسائل التحديثات بالبريد.",
+  reply_email_label:"البريد الإلكتروني (فقط إذا أردت ردًا)",
   hero_title:'أدوات أشعة تعمل بالطريقة التي يعمل بها <span class="grad">أطباء الأشعة</span>.',
   hero_lead:"أنا حسن، طبيب أشعة أبني البرامج التي تمنيت دائمًا وجودها على اللابتوب والهاتف الخاصين بي — سريعة، مركّزة، مجانية، وتعمل بالكامل دون إنترنت، على ويندوز وأندرويد. لا محطات عمل ثقيلة، ولا تراخيص بأسعار فلكية.",
   hero_cta1:"حمّل Personal DICOM Viewer", hero_cta2:"اكتشف المميزات",
@@ -2798,7 +2871,13 @@ de: {
   soon_feedback:"Feedback senden",
   contactme_title:"Kontakt aufnehmen",
   contactme_sub:"Fragen zu einem Programm, eine Idee zur Zusammenarbeit oder ein Werkzeug, das Sie sich im Befundungsraum wünschen? Schreiben Sie Ihre Nachricht hier und drücken Sie auf „Senden“ — sie landet direkt in meinem Postfach, und ich lese jede Nachricht.",
-  contactme_label:"Ihre Nachricht", reply_email_label:"Ihre E-Mail (optional, damit ich antworten kann)", reply_email_ph:"Ihre E-Mail (optional — damit ich Ihnen antworten kann)", contactme_ph:"Hallo Hassan, ich wollte fragen zu…", contactme_copy:"Senden",
+  contactme_label:"Ihre Nachricht", contactme_ph:"Hallo Hassan, ich wollte fragen zu…", contactme_copy:"Senden",
+  start_title:"In 3 Schritten starten", start_sub:"Personal DICOM Viewer, vom Download bis zu Ihrer ersten Studie:",
+  start1_t:"Herunterladen", start1_d:"Windows 10/11 (v1.9.9) oder Android (v1.9.3), kostenlos aus den offiziellen GitHub-Releases unten.",
+  start2_t:"Installieren und öffnen", start2_d:"Kein Konto, kein Lizenzschlüssel — nach der Installation komplett offline.",
+  start3_t:"Studie öffnen", start3_d:"Eine DICOM-Datei, einen Ordner, ein ZIP oder eine CD/DVD — oder mit PACS verbinden. F1 öffnet die Schnellstart-Anleitung.",
+  start_note:"Sie müssen nichts abonnieren, um es zu nutzen — ein Abonnement sendet nur Update-E-Mails.",
+  reply_email_label:"E-Mail (nur wenn Sie eine Antwort wünschen)",
   hero_title:'Radiologie-Werkzeuge, die so arbeiten wie <span class="grad">Radiologen</span>.',
   hero_lead:"Ich bin Hassan Eldahrawi, Radiologe, und baue die Software, die ich mir immer auf meinem eigenen Laptop und Handy gewünscht habe — schnell, fokussiert, kostenlos und komplett offline, für Windows und Android. Keine schweren Workstations, keine astronomischen Lizenzen.",
   hero_cta1:"Personal DICOM Viewer holen", hero_cta2:"Funktionen entdecken",
@@ -2963,7 +3042,13 @@ fr: {
   soon_feedback:"Envoyer un avis",
   contactme_title:"Me contacter",
   contactme_sub:"Une question sur un programme, une idée de collaboration, ou un outil que vous aimeriez dans votre salle d'interprétation ? Écrivez votre message ici et appuyez sur « Envoyer » — il arrive directement dans ma boîte mail, et je lis chaque message.",
-  contactme_label:"Votre message", reply_email_label:"Votre e-mail (facultatif, pour que je puisse répondre)", reply_email_ph:"Votre e-mail (facultatif — pour que je puisse vous répondre)", contactme_ph:"Bonjour Hassan, je voulais demander…", contactme_copy:"Envoyer",
+  contactme_label:"Votre message", contactme_ph:"Bonjour Hassan, je voulais demander…", contactme_copy:"Envoyer",
+  start_title:"Commencer en 3 étapes", start_sub:"Personal DICOM Viewer, du téléchargement à votre premier examen :",
+  start1_t:"Télécharger", start1_d:"Windows 10/11 (v1.9.9) ou Android (v1.9.3), gratuitement depuis les versions officielles GitHub ci-dessous.",
+  start2_t:"Installer et ouvrir", start2_d:"Aucun compte, aucune clé de licence — entièrement hors ligne après l'installation.",
+  start3_t:"Ouvrir votre examen", start3_d:"Un fichier, dossier, ZIP ou CD/DVD DICOM — ou connexion au PACS. F1 ouvre le guide de démarrage rapide.",
+  start_note:"Pas besoin de vous abonner pour l'utiliser — l'abonnement sert uniquement à recevoir les e-mails de mise à jour.",
+  reply_email_label:"E-mail (seulement si vous voulez une réponse)",
   hero_title:'Des outils de radiologie qui travaillent comme les <span class="grad">radiologues</span>.',
   hero_lead:"Je suis Hassan Eldahrawi, radiologue, et je construis les logiciels que j'ai toujours souhaité avoir sur mon propre portable et mon téléphone — rapides, ciblés, gratuits et entièrement hors ligne, sur Windows et Android. Ni stations de travail lourdes, ni licences astronomiques.",
   hero_cta1:"Obtenir Personal DICOM Viewer", hero_cta2:"Découvrir les fonctions",
