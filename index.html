@@ -508,6 +508,9 @@
   .prog-hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:30px 0 56px}
   .prog-hero h1{font-size:clamp(32px,4.8vw,54px)}
   .prog-hero .lead{color:var(--muted);font-size:clamp(16px,2vw,18.5px);line-height:1.65;margin:0 0 26px;max-width:36em}
+  .prog-video{max-width:960px;margin:0 auto}
+  .prog-video video{display:block;width:100%;aspect-ratio:16/9;height:auto;border-radius:18px;border:1px solid rgba(140,200,255,.35);background:#000;box-shadow:0 24px 54px rgba(0,0,0,.6),0 0 42px rgba(0,87,255,.22)}
+  .prog-video p{color:var(--muted);font-size:14.5px;margin:12px 2px 0}
   .prog-badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
   .prog-badges .ptag{font-size:12px;padding:7px 14px}
   .prog-art{
@@ -2224,6 +2227,13 @@ function renderProgramPage(p){
   var faq = c.faq.map(function(q){
     return '<details class="reveal"><summary>' + escHtml(q[0]) + '</summary><div class="faq-body"><div class="faq-inner"><p>' + escHtml(q[1]) + "</p></div></div></details>";
   }).join("");
+  var videoHead = {en:"Watch: Bone Age Lite in 90 seconds", ar:"شاهد: Bone Age Lite في 90 ثانية", de:"Ansehen: Bone Age Lite in 90 Sekunden", fr:"Regarder : Bone Age Lite en 90 secondes"}[currentLang] || "Watch: Bone Age Lite in 90 seconds";
+  var videoNote = {en:"English voiceover with captions.", ar:"تعليق صوتي بالإنجليزية مع ترجمة مكتوبة.", de:"Englischer Kommentar mit Untertiteln.", fr:"Voix off en anglais avec sous-titres."}[currentLang] || "English voiceover with captions.";
+  var videoSection = p.slug === "bone-age-detection"
+    ? '<section style="padding-top:8px"><div class="sec-head reveal"><h2>' + escHtml(videoHead) + '</h2></div>' +
+      '<div class="prog-video reveal"><video controls preload="none" playsinline poster="assets/bone-age-lite-poster.jpg" aria-label="Bone Age Lite launch video">' +
+      '<source src="assets/bone-age-lite-launch.mp4" type="video/mp4"></video><p>' + escHtml(videoNote) + "</p></div></section>"
+    : "";
   var disclaimer = c.disclaimer
     ? '<div class="disclaimer reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 2.5 20h19z" stroke="#ffb454" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4.5" stroke="#ffb454" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.2" fill="#ffb454"/></svg><span>' + escHtml(c.disclaimer) + "</span></div>"
     : "";
@@ -2234,7 +2244,7 @@ function renderProgramPage(p){
       '<p class="lead"><b style="color:var(--ink)">' + escHtml(c.hero) + "</b> " + escHtml(c.lead) + "</p>" +
       '<div class="cta-row"><a class="btn primary" href="#/subscribe" data-subscribe-interest="' + p.slug + '">' + escHtml(ui.notify) + "</a>" +
       '<a class="btn ghost" href="#/feedback">' + escHtml(ui.feedback) + "</a></div>" +
-    '</div><div class="prog-art reveal" aria-hidden="true">' + ICONS[p.icon] + "</div></div>" +
+    '</div><div class="prog-art reveal" aria-hidden="true">' + ICONS[p.icon] + "</div></div>" + videoSection +
     '<section style="padding-top:8px"><div class="sec-head reveal"><span class="kicker"><i></i><span>' + escHtml(p.name) + "</span></span>" +
       "<h2>" + escHtml(ui.benefits) + '</h2></div><div class="feat-grid">' + benefits + "</div></section>" +
     '<section style="padding-top:8px"><div class="sec-head reveal"><h2>' + escHtml(ui.how) + '</h2></div><div class="steps">' + steps + "</div></section>" +
