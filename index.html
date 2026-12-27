@@ -1646,6 +1646,8 @@ var wraps = PROGRAMS.map(function(p, i){
   wrap.className = "cwrap";
   var status = p.status === "free"
     ? '<span class="ptag free" data-i18n="tag_free">FREE</span>'
+    : p.slug === "bone-age-detection"
+    ? '<span class="pcard-tags"><span class="ptag trial" data-i18n="tag_available">Available now</span><span class="ptag trial" data-i18n="tag_trial">Free trial</span></span>'
     : '<span class="pcard-tags"><span class="ptag soon" data-i18n="coming_soon">Coming soon</span>' +
       (p.status === "trial" ? '<span class="ptag trial" data-i18n="tag_trial">Free trial</span>' : '') + '</span>';
   wrap.innerHTML =
@@ -1903,12 +1905,12 @@ var PROGRAM_PAGES = {
    ["Verify and report","Check the segmentation overlay and verdict, edit the Greulich & Pyle style report, and export it to Word."]],
   modelsNote:"Just two local models, each with one job: estimating the age, and explaining it anatomically. The optional online second opinion is blinded to age and is never averaged with the local result.",
   faq:[
-   ["Is it free?","It launches with a free trial, so you can evaluate it on your own cases before deciding. It is not a permanently free program like Personal DICOM Viewer."],
-   ["When can I get it?","It is coming soon. Subscribe below and you will be notified the moment the free trial opens."],
+   ["Is it free?","The first 20 cases are free on every new device, no account needed, so you can evaluate it on your own cases before deciding. After that, offline activation by case bundles or an annual license. It is not a permanently free program like Personal DICOM Viewer."],
+   ["How do I get it?","Download v0.8.4-lite for Windows from this page (715 MB installer). The first 20 cases are free; activation after that is fully offline."],
    ["Do I need internet or a powerful computer?","No. The core workflow runs fully offline on your Windows computer, with a simple install and an English interface in dark or light mode."],
    ["Does patient data leave my computer?","Not in the core workflow: no patient data leaves your machine. Only if you request the optional online second opinion is the image sent to your own AI assistant, with no age data attached. Check the image itself first for any identifiers burned into it, as those would be visible in the image sent."],
    ["Can I use it for clinical diagnosis?","Bone Age Lite is decision support, not a certified medical device. It speeds up the estimate and shows its anatomical basis, but the final assessment and sign-off are always the radiologist's."]],
-  status:"Coming soon, with a free trial at launch. Subscribe to be first to try it on your own cases.",
+  status:"Available now: v0.8.4-lite for Windows, with 20 free cases on every new device. Official download only from the button on this page (GitHub Releases).",
   disclaimer:"Decision support only: Bone Age Lite is not a certified medical device. Estimates require verification, and the final assessment and sign-off are always the radiologist's."
  },
  ar:{
@@ -1925,12 +1927,12 @@ var PROGRAM_PAGES = {
    ["تحقق واكتب التقرير","راجع طبقة التقسيم والحكم، وعدّل التقرير بأسلوب Greulich & Pyle، وصدّره إلى Word."]],
   modelsNote:"نموذجان محليان فقط، لكل منهما مهمة واحدة: تقدير العمر، وتفسيره تشريحيًا. والرأي الثاني الاختياري عبر الإنترنت أعمى عن العمر ولا يُحسب متوسطه أبدًا مع النتيجة المحلية.",
   faq:[
-   ["هل البرنامج مجاني؟","سيُطلق مع تجربة مجانية لتقيّمه على حالاتك بنفسك قبل أن تقرر. وهو ليس مجانيًا بالكامل مثل Personal DICOM Viewer."],
-   ["متى يمكنني الحصول عليه؟","قريبًا. اشترك بالأسفل وسيصلك إشعار فور فتح التجربة المجانية."],
+   ["هل البرنامج مجاني؟","أول 20 حالة مجانًا على أي جهاز جديد ومن غير حساب، لتقيّمه على حالاتك بنفسك قبل أن تقرر. وبعدها التفعيل أوفلاين بباقات حالات أو اشتراك سنوي. وهو ليس مجانيًا بالكامل مثل Personal DICOM Viewer."],
+   ["كيف أحصل عليه؟","حمّل v0.8.4-lite لويندوز من هذه الصفحة (ملف تثبيت 715MB). أول 20 حالة مجانًا، والتفعيل بعدها أوفلاين بالكامل."],
    ["هل أحتاج إنترنت أو جهازًا قويًا؟","لا. الشغل الأساسي يعمل دون إنترنت بالكامل على جهاز ويندوز الخاص بك، بتثبيت بسيط وواجهة إنجليزية بوضع داكن أو فاتح."],
    ["هل تغادر بيانات المرضى جهازي؟","ليس في الشغل الأساسي: لا تغادر أي بيانات مريض جهازك. وفقط إذا طلبت الرأي الثاني الاختياري عبر الإنترنت تُرسل الصورة إلى مساعد الذكاء الاصطناعي الخاص بك دون أي بيانات عمرية. تحقق أولًا من الصورة نفسها بحثًا عن أي بيانات تعريفية محروقة فيها، لأنها ستكون ظاهرة في الصورة المرسلة."],
    ["هل يمكنني استخدامه للتشخيص الإكلينيكي؟","برنامج Bone Age Lite أداة مساعدة لاتخاذ القرار، وليس جهازًا طبيًا معتمدًا. يسرّع التقدير ويُظهر أساسه التشريحي، لكن التقييم النهائي والاعتماد دائمًا لطبيب الأشعة."]],
-  status:"قريبًا، مع تجربة مجانية عند الإطلاق. اشترك لتكون أول من يجرّبه على حالاته.",
+  status:"متاح الآن: v0.8.4-lite لويندوز، مع 20 حالة مجانًا على أي جهاز جديد. التحميل الرسمي فقط من زر هذه الصفحة (GitHub Releases).",
   disclaimer:"أداة مساعدة لاتخاذ القرار فقط: Bone Age Lite ليس جهازًا طبيًا معتمدًا. التقديرات تحتاج تحققًا، والتقييم النهائي والاعتماد دائمًا لطبيب الأشعة."
  },
  de:{
@@ -1947,12 +1949,12 @@ var PROGRAM_PAGES = {
    ["Prüfen und berichten","Segmentierungs-Overlay und Urteil prüfen, den Bericht im Greulich-&-Pyle-Stil bearbeiten und nach Word exportieren."]],
   modelsNote:"Nur zwei lokale Modelle, jedes mit einer Aufgabe: das Alter schätzen und es anatomisch erklären. Die optionale Online-Zweitmeinung ist gegenüber dem Alter verblindet und wird niemals mit dem lokalen Ergebnis gemittelt.",
   faq:[
-   ["Ist es kostenlos?","Es startet mit einer kostenlosen Testphase, damit Sie es an Ihren eigenen Fällen prüfen können, bevor Sie sich entscheiden. Es ist kein dauerhaft kostenloses Programm wie der Personal DICOM Viewer."],
-   ["Wann kann ich es bekommen?","Es kommt demnächst. Abonnieren Sie unten und Sie werden benachrichtigt, sobald die Testphase öffnet."],
+   ["Ist es kostenlos?","Die ersten 20 Fälle sind auf jedem neuen Gerät kostenlos, ohne Konto, damit Sie es an Ihren eigenen Fällen prüfen können. Danach Offline-Aktivierung per Fallpaket oder Jahreslizenz. Es ist kein dauerhaft kostenloses Programm wie der Personal DICOM Viewer."],
+   ["Wie bekomme ich es?","Laden Sie v0.8.4-lite für Windows auf dieser Seite herunter (715 MB Installer). Die ersten 20 Fälle sind kostenlos; die Aktivierung danach ist komplett offline."],
    ["Brauche ich Internet oder einen starken Rechner?","Nein. Der Kern-Workflow läuft komplett offline auf Ihrem Windows-Rechner, mit einfacher Installation und englischer Oberfläche im dunklen oder hellen Modus."],
    ["Verlassen Patientendaten meinen Rechner?","Im Kern-Workflow nicht: Keine Patientendaten verlassen Ihr Gerät. Nur wenn Sie die optionale Online-Zweitmeinung anfordern, wird das Bild ohne Altersdaten an Ihren eigenen KI-Assistenten gesendet. Prüfen Sie das Bild vorher auf eingebrannte Identifikatoren, da diese im gesendeten Bild sichtbar wären."],
    ["Kann ich es zur klinischen Diagnose nutzen?","Bone Age Lite ist Entscheidungsunterstützung, kein zertifiziertes Medizinprodukt. Es beschleunigt die Schätzung und zeigt ihre anatomische Grundlage, aber die endgültige Einschätzung und Freigabe trifft immer der Radiologe."]],
-  status:"Demnächst, mit kostenloser Testphase zum Start. Abonnieren Sie, um es als Erster an Ihren Fällen zu testen.",
+  status:"Jetzt verfügbar: v0.8.4-lite für Windows, mit 20 kostenlosen Fällen auf jedem neuen Gerät. Offizieller Download nur über die Schaltfläche auf dieser Seite (GitHub Releases).",
   disclaimer:"Nur Entscheidungsunterstützung: Bone Age Lite ist kein zertifiziertes Medizinprodukt. Schätzungen erfordern Prüfung; die endgültige Einschätzung und Freigabe trifft immer der Radiologe."
  },
  fr:{
@@ -1969,12 +1971,12 @@ var PROGRAM_PAGES = {
    ["Vérifiez et rapportez","Contrôlez la superposition de segmentation et le verdict, modifiez le rapport dans le style Greulich & Pyle, puis exportez-le vers Word."]],
   modelsNote:"Deux modèles locaux seulement, chacun avec un rôle : estimer l'âge, et l'expliquer anatomiquement. Le deuxième avis en ligne optionnel est aveugle à l'âge et n'est jamais moyenné avec le résultat local.",
   faq:[
-   ["Est-ce gratuit ?","Il sera lancé avec un essai gratuit, pour l'évaluer sur vos propres cas avant de décider. Ce n'est pas un programme gratuit en permanence comme Personal DICOM Viewer."],
-   ["Quand pourrai-je l'obtenir ?","Bientôt. Abonnez-vous ci-dessous et vous serez prévenu dès l'ouverture de l'essai gratuit."],
+   ["Est-ce gratuit ?","Les 20 premiers cas sont gratuits sur chaque nouvel appareil, sans compte, pour l'évaluer sur vos propres cas avant de décider. Ensuite, activation hors ligne par lots de cas ou licence annuelle. Ce n'est pas un programme gratuit en permanence comme Personal DICOM Viewer."],
+   ["Comment l'obtenir ?","Téléchargez v0.8.4-lite pour Windows depuis cette page (installateur de 715 Mo). Les 20 premiers cas sont gratuits ; l'activation ensuite est entièrement hors ligne."],
    ["Faut-il internet ou un ordinateur puissant ?","Non. Le flux principal fonctionne entièrement hors ligne sur votre ordinateur Windows, avec une installation simple et une interface en anglais, en mode sombre ou clair."],
    ["Les données des patients quittent-elles mon ordinateur ?","Pas dans le flux principal : aucune donnée patient ne quitte votre machine. Ce n'est que si vous demandez le deuxième avis en ligne optionnel que l'image est envoyée à votre propre assistant IA, sans donnée d'âge. Vérifiez d'abord l'image elle-même pour tout identifiant incrusté, car il serait visible dans l'image envoyée."],
    ["Puis-je l'utiliser pour le diagnostic clinique ?","Bone Age Lite est une aide à la décision, pas un dispositif médical certifié. Il accélère l'estimation et montre sa base anatomique, mais l'évaluation finale et la validation appartiennent toujours au radiologue."]],
-  status:"Bientôt, avec un essai gratuit au lancement. Abonnez-vous pour l'essayer en premier sur vos cas.",
+  status:"Disponible : v0.8.4-lite pour Windows, avec 20 cas gratuits sur chaque nouvel appareil. Téléchargement officiel uniquement via le bouton de cette page (GitHub Releases).",
   disclaimer:"Aide à la décision uniquement : Bone Age Lite n'est pas un dispositif médical certifié. Les estimations requièrent une vérification, et l'évaluation finale comme la validation appartiennent toujours au radiologue."
  }
 },
@@ -2258,9 +2260,14 @@ function renderProgramPage(p){
   if (!page) return false;
   var ui = PAGE_UI[currentLang] || PAGE_UI.en;
   var c = page[currentLang] || page.en;
-  var badge = '<span class="ptag soon">' + escHtml(ui.soon) + '</span>' +
-    (p.status === "trial" ? '<span class="ptag trial">' + escHtml(ui.trial) + '</span>' : '') +
-    (p.status === "paid" ? '<span class="ptag">' + escHtml(ui.paid) + '</span>' : '');
+  var isBoneAge = p.slug === "bone-age-detection";
+  var dlLabel = {en:"Download for Windows — 20 free cases", ar:"حمّل لويندوز — 20 حالة مجانًا", de:"Für Windows herunterladen — 20 Fälle kostenlos", fr:"Télécharger pour Windows — 20 cas gratuits"}[currentLang] || "Download for Windows — 20 free cases";
+  var availLabel = {en:"Available now · v0.8.4-lite", ar:"متاح الآن · v0.8.4-lite", de:"Jetzt verfügbar · v0.8.4-lite", fr:"Disponible · v0.8.4-lite"}[currentLang] || "Available now · v0.8.4-lite";
+  var badge = isBoneAge
+    ? '<span class="ptag trial">' + escHtml(availLabel) + '</span><span class="ptag trial">' + escHtml(ui.trial) + '</span>'
+    : '<span class="ptag soon">' + escHtml(ui.soon) + '</span>' +
+      (p.status === "trial" ? '<span class="ptag trial">' + escHtml(ui.trial) + '</span>' : '') +
+      (p.status === "paid" ? '<span class="ptag">' + escHtml(ui.paid) + '</span>' : '');
   var benefits = c.benefits.map(function(b){
     return '<div class="card feat reveal"><h3>' + escHtml(b[0]) + '</h3><p style="margin:0">' + escHtml(b[1]) + '</p></div>';
   }).join("");
@@ -2286,7 +2293,9 @@ function renderProgramPage(p){
       '<div class="prog-badges">' + badge + "</div>" +
       "<h1>" + escHtml(p.name) + "</h1>" +
       '<p class="lead"><b style="color:var(--ink)">' + escHtml(c.hero) + "</b> " + escHtml(c.lead) + "</p>" +
-      '<div class="cta-row"><a class="btn primary" href="#/subscribe" data-subscribe-interest="' + p.slug + '">' + escHtml(ui.notify) + "</a>" +
+      '<div class="cta-row">' + (isBoneAge
+        ? '<a class="btn primary" href="' + "https://github.com/Eldahrawi/Bone-Age-Lite/releases/download/v0.8.4-lite/BoneAgeLite-Setup-v0.8.4-lite.exe" + '">' + escHtml(dlLabel) + "</a>"
+        : '<a class="btn primary" href="#/subscribe" data-subscribe-interest="' + p.slug + '">' + escHtml(ui.notify) + "</a>") +
       '<a class="btn ghost" href="#/feedback">' + escHtml(ui.feedback) + "</a></div>" +
     '</div><div class="prog-art reveal" aria-hidden="true">' + ICONS[p.icon] + "</div></div>" + videoSection +
     '<section style="padding-top:8px"><div class="sec-head reveal"><span class="kicker"><i></i><span>' + escHtml(p.name) + "</span></span>" +
@@ -2297,7 +2306,10 @@ function renderProgramPage(p){
     '<section style="padding-top:8px"><div class="sec-head reveal"><h2>' + escHtml(ui.faq) + '</h2></div><div class="faq">' + faq + "</div>" +
       (disclaimer ? '<div style="margin-top:22px">' + disclaimer + "</div>" : "") + "</section>" +
     '<section style="padding-top:8px"><div class="dl reveal"><div><h2>' + escHtml(ui.status) + "</h2><p>" + escHtml(c.status) + "</p>" +
-      '<div class="cta-row" style="margin:0"><a class="btn primary" href="#/subscribe" data-subscribe-interest="' + p.slug + '">' + escHtml(ui.notify) + "</a></div></div>" +
+      (isBoneAge ? '<div class="pay-box">' + ({en:'<h3>How to activate after the 20 free cases</h3><p>1. Choose a case bundle or the annual license. 2. Contact us on WhatsApp or by email at <a href="https://wa.me/201007112609">+201007112609</a> / <a href="https://wa.me/966583203132">+966583203132</a> · <a href="mailto:Hassan_eldhrawy@outlook.com">Hassan_eldhrawy@outlook.com</a> to get the payment details (Vodafone Cash or bank transfer). 3. After paying, send the payment receipt together with the Device ID shown in the program. 4. You receive your activation code and paste it into the program — activation works fully offline.</p>', ar:'<h3>إزاي تفعّل بعد الـ20 حالة المجانية</h3><p>1. اختار باقة حالات أو الاشتراك السنوي. 2. تواصل معانا واتساب أو إيميل على <a href="https://wa.me/201007112609">+201007112609</a> / <a href="https://wa.me/966583203132">+966583203132</a> · <a href="mailto:Hassan_eldhrawy@outlook.com">Hassan_eldhrawy@outlook.com</a> عشان تاخد تفاصيل الدفع (فودافون كاش أو تحويل بنكي). 3. بعد الدفع ابعت صورة الإيصال مع الـ Device ID اللي ظاهر في البرنامج. 4. هيوصلك كود التفعيل، الصقه في البرنامج — والتفعيل بيشتغل أوفلاين بالكامل.</p>', de:'<h3>Aktivierung nach den 20 kostenlosen Fällen</h3><p>Kontaktieren Sie uns per WhatsApp oder E-Mail an <a href="https://wa.me/201007112609">+201007112609</a> / <a href="https://wa.me/966583203132">+966583203132</a> · <a href="mailto:Hassan_eldhrawy@outlook.com">Hassan_eldhrawy@outlook.com</a> für die Zahlungsdetails (Vodafone Cash oder Banküberweisung); senden Sie danach den Beleg mit der im Programm angezeigten Device ID und Sie erhalten Ihren Offline-Aktivierungscode.</p>', fr:'<h3>Activation après les 20 cas gratuits</h3><p>Contactez-nous par WhatsApp ou e-mail à <a href="https://wa.me/201007112609">+201007112609</a> / <a href="https://wa.me/966583203132">+966583203132</a> · <a href="mailto:Hassan_eldhrawy@outlook.com">Hassan_eldhrawy@outlook.com</a> pour les détails de paiement (Vodafone Cash ou virement bancaire) ; envoyez ensuite le reçu avec le Device ID affiché dans le programme et vous recevrez votre code d\'activation hors ligne.</p>'}[currentLang] || '') + '</div>' : '') +
+      '<div class="cta-row" style="margin:0">' + (isBoneAge
+        ? '<a class="btn primary" href="' + "https://github.com/Eldahrawi/Bone-Age-Lite/releases/download/v0.8.4-lite/BoneAgeLite-Setup-v0.8.4-lite.exe" + '">' + escHtml(dlLabel) + "</a>"
+        : '<a class="btn primary" href="#/subscribe" data-subscribe-interest="' + p.slug + '">' + escHtml(ui.notify) + "</a>") + "</div></div>" +
       '<div class="prog-badges" style="margin:0">' + badge + "</div></div></section>";
   document.getElementById("view-program").setAttribute("data-slug", p.slug);
   observeReveals(document.getElementById("programPage"));
@@ -2629,23 +2641,23 @@ var SEO = {
         "Abonnez-vous aux nouvelles versions, nouveaux programmes de radiologie et annonces de lancement de Hassan Eldahrawi."]
   },
   "bone-age-detection": {
-    en:["Bone Age Lite — Offline Bone Age Estimation with Anatomical QA, Free Trial Coming Soon",
-        "Bone age from a hand X-ray in two screens: two local models — age estimation trained on thousands of cases, plus FleXray 5-region segmentation for a visual anatomical explanation. Fully offline, editable Greulich & Pyle style Word report, optional blinded online second opinion. Coming soon with a free trial."],
-    ar:["Bone Age Lite — تقدير العمر العظمي دون إنترنت مع تحقق تشريحي، تجربة مجانية قريبًا",
+    en:["Bone Age Lite — Offline Bone Age Estimation with Anatomical QA, 20 Free Cases",
+        "Bone age from a hand X-ray in two screens: two local models — age estimation trained on thousands of cases, plus FleXray 5-region segmentation for a visual anatomical explanation. Fully offline, editable Greulich & Pyle style Word report, optional blinded online second opinion. Download v0.8.4-lite for Windows with 20 free cases."],
+    ar:["Bone Age Lite — تقدير العمر العظمي دون إنترنت مع تحقق تشريحي، 20 حالة مجانًا",
         "العمر العظمي من أشعة اليد في شاشتين: نموذجان محليان — تقدير عمر مدرب على آلاف الحالات، وتقسيم FleXray لمناطق اليد الخمس لتفسير تشريحي بصري. دون إنترنت بالكامل، تقرير Word قابل للتعديل بأسلوب Greulich & Pyle، ورأي ثانٍ اختياري أعمى عن العمر. قريبًا مع تجربة مجانية."],
-    de:["Bone Age Lite — Offline-Knochenalterschätzung mit anatomischer QA, kostenlose Testphase demnächst",
+    de:["Bone Age Lite — Offline-Knochenalterschätzung mit anatomischer QA, 20 Fälle kostenlos",
         "Knochenalter aus einem Hand-Röntgenbild in zwei Bildschirmen: zwei lokale Modelle — Altersschätzung, trainiert an Tausenden von Fällen, plus FleXray-Segmentierung der fünf Handregionen für eine visuelle anatomische Erklärung. Komplett offline, editierbarer Word-Bericht im Greulich-&-Pyle-Stil, optionale verblindete Online-Zweitmeinung. Demnächst mit kostenloser Testphase."],
-    fr:["Bone Age Lite — Estimation de l'âge osseux hors ligne avec QA anatomique, essai gratuit bientôt",
+    fr:["Bone Age Lite — Estimation de l'âge osseux hors ligne avec QA anatomique, 20 cas gratuits",
         "Âge osseux depuis une radiographie de la main en deux écrans : deux modèles locaux — estimation d'âge entraînée sur des milliers de cas, plus segmentation FleXray des cinq régions de la main pour une explication anatomique visuelle. Entièrement hors ligne, rapport Word modifiable dans le style Greulich & Pyle, deuxième avis en ligne optionnel à l'aveugle. Bientôt avec essai gratuit."]
   },
   "mammo-sight": {
     en:["Mammo-Sight — 8 Independent AI Opinions on a Mammogram, Free Trial Coming Soon",
         "Offline mammography research workstation: eight independent AI models for lesions, microcalcifications, density and four-view risk, on an ordinary Windows computer. Coming soon with a free trial. Research use only."],
-    ar:["Mammo-Sight — 8 آراء مستقلة بالذكاء الاصطناعي في الماموجرام، تجربة مجانية قريبًا",
+    ar:["Mammo-Sight — 8 آراء مستقلة بالذكاء الاصطناعي في الماموجرام، 20 حالة مجانًا",
         "محطة عمل بحثية للماموجرام دون إنترنت: ثمانية نماذج ذكاء اصطناعي مستقلة للآفات والتكلسات الدقيقة والكثافة وخطورة الفحص رباعي الزوايا، على جهاز ويندوز عادي. قريبًا مع تجربة مجانية. للأغراض البحثية فقط."],
-    de:["Mammo-Sight — 8 unabhängige KI-Meinungen zur Mammographie, kostenlose Testphase demnächst",
+    de:["Mammo-Sight — 8 unabhängige KI-Meinungen zur Mammographie, 20 Fälle kostenlos",
         "Offline-Forschungsstation für Mammographie: acht unabhängige KI-Modelle für Läsionen, Mikroverkalkungen, Dichte und Vier-Ansichten-Risiko, auf einem gewöhnlichen Windows-Rechner. Demnächst mit kostenloser Testphase. Nur für Forschung."],
-    fr:["Mammo-Sight — 8 avis IA indépendants sur une mammographie, essai gratuit bientôt",
+    fr:["Mammo-Sight — 8 avis IA indépendants sur une mammographie, 20 cas gratuits",
         "Station de recherche mammographique hors ligne : huit modèles d'IA indépendants pour lésions, microcalcifications, densité et risque sur quatre vues, sur un ordinateur Windows ordinaire. Bientôt avec essai gratuit. Usage recherche uniquement."]
   },
   "emergency-ct-ai": {
