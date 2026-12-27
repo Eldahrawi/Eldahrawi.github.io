@@ -2295,7 +2295,7 @@ function renderProgramPage(p){
   var faq = c.faq.map(function(q){
     return '<details class="reveal"><summary>' + escHtml(q[0]) + '</summary><div class="faq-body"><div class="faq-inner"><p>' + escHtml(q[1]) + "</p></div></div></details>";
   }).join("");
-  var videoHead = {en:"Watch: Bone Age Lite in 90 seconds", ar:"شاهد: Bone Age Lite في 90 ثانية", de:"Ansehen: Bone Age Lite in 90 Sekunden", fr:"Regarder : Bone Age Lite en 90 secondes"}[currentLang] || "Watch: Bone Age Lite in 90 seconds";
+  var videoHead = {en:"Watch: Bone Age Lite in under two minutes", ar:"شاهد: Bone Age Lite في أقل من دقيقتين", de:"Ansehen: Bone Age Lite in unter zwei Minuten", fr:"Regarder : Bone Age Lite en moins de deux minutes"}[currentLang] || "Watch: Bone Age Lite in under two minutes";
   var videoNote = {en:"English voiceover with captions.", ar:"تعليق صوتي بالإنجليزية مع ترجمة مكتوبة.", de:"Englischer Kommentar mit Untertiteln.", fr:"Voix off en anglais avec sous-titres."}[currentLang] || "English voiceover with captions.";
   var videoSection = p.slug === "bone-age-detection"
     ? '<section style="padding-top:8px"><div class="sec-head reveal"><h2>' + escHtml(videoHead) + '</h2></div>' +
