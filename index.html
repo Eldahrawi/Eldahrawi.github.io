@@ -2263,8 +2263,9 @@ function renderProgramPage(p){
   var isBoneAge = p.slug === "bone-age-detection";
   var dlLabel = {en:"Download for Windows — 20 free cases", ar:"حمّل لويندوز — 20 حالة مجانًا", de:"Für Windows herunterladen — 20 Fälle kostenlos", fr:"Télécharger pour Windows — 20 cas gratuits"}[currentLang] || "Download for Windows — 20 free cases";
   var availLabel = {en:"Available now · v0.8.4-lite", ar:"متاح الآن · v0.8.4-lite", de:"Jetzt verfügbar · v0.8.4-lite", fr:"Disponible · v0.8.4-lite"}[currentLang] || "Available now · v0.8.4-lite";
+  var trialLabel = {en:"20 free cases", ar:"20 حالة مجانًا", de:"20 Fälle kostenlos", fr:"20 cas gratuits"}[currentLang] || "20 free cases";
   var badge = isBoneAge
-    ? '<span class="ptag trial">' + escHtml(availLabel) + '</span><span class="ptag trial">' + escHtml(ui.trial) + '</span>'
+    ? '<span class="ptag trial">' + escHtml(availLabel) + '</span><span class="ptag trial">' + escHtml(trialLabel) + '</span>'
     : '<span class="ptag soon">' + escHtml(ui.soon) + '</span>' +
       (p.status === "trial" ? '<span class="ptag trial">' + escHtml(ui.trial) + '</span>' : '') +
       (p.status === "paid" ? '<span class="ptag">' + escHtml(ui.paid) + '</span>' : '');
