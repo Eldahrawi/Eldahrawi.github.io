@@ -1549,7 +1549,6 @@
               <option value="dicom-viewer">Personal DICOM Viewer</option>
               <option value="radiology-reporting">Radiology Reporting System</option>
               <option value="emergency-ct-ai">Emergency CT AI</option>
-              <option value="bone-age-detection">Bone Age Detection</option>
               <option value="mammo-sight">Mammo-Sight</option>
               <option value="ai-programs" data-i18n="sub_interest_ai">Radiology AI programs</option>
             </select>
@@ -1623,12 +1622,6 @@ var PROGRAMS = [
          ar:"عين ثانية تراجع معك مقطعيات المخ والبطن في الطوارئ، لتظهر النتائج الحرجة أسرع.",
          de:"Ein zweites Augenpaar für Notfall-CT von Kopf und Abdomen, damit kritische Befunde schneller sichtbar werden.",
          fr:"Une deuxième paire d'yeux pour le scanner d'urgence tête et abdomen, pour faire remonter plus vite les trouvailles critiques."}},
-  {slug:"bone-age-detection", name:"Bone Age Detection", icon:"boneage", glow:"rgba(90,180,255,.45)", status:"trial",
-   sub:{en:"Bone age AI · Free trial",ar:"عمر العظام · تجربة مجانية",de:"Knochenalter-KI · Kostenlose Testphase",fr:"Âge osseux IA · Essai gratuit"},
-   desc:{en:"Bone age from a hand X-ray in two screens — two local models, an anatomical explanation you can verify, fully offline.",
-         ar:"العمر العظمي من أشعة اليد في شاشتين — نموذجان محليان، وتفسير تشريحي يمكنك التحقق منه، ودون إنترنت بالكامل.",
-         de:"Knochenalter aus einem Hand-Röntgenbild in zwei Bildschirmen — zwei lokale Modelle, eine anatomische Erklärung, die Sie prüfen können, komplett offline.",
-         fr:"L'âge osseux depuis une radiographie de la main en deux écrans — deux modèles locaux, une explication anatomique vérifiable, entièrement hors ligne."}},
   {slug:"mammo-sight", name:"Mammo-Sight", icon:"mammo", glow:"rgba(255,110,180,.32)", status:"trial",
    sub:{en:"Mammography AI · Free trial",ar:"ماموجرام · تجربة مجانية",de:"Mammographie-KI · Kostenlose Testphase",fr:"IA mammographie · Essai gratuit"},
    desc:{en:"Eight independent AI opinions on a mammogram, on your own computer — no cloud, no graphics card needed.",
@@ -1669,7 +1662,7 @@ var wraps = PROGRAMS.map(function(p, i){
   wrap.innerHTML =
     '<a class="pcard" draggable="false" href="#/program/' + p.slug + '" aria-label="' + p.name + '">' +
       '<div class="pcard-face" style="--glow:' + p.glow + '">' +
-        '<div class="pcard-top"><span class="pcard-num">0' + (i + 1) + ' / 08</span>' + status + '</div>' +
+        '<div class="pcard-top"><span class="pcard-num">0' + (i + 1) + ' / 07</span>' + status + '</div>' +
         '<div class="pcard-art"><div class="ring">' + ICONS[p.icon] + '</div></div>' +
         '<div class="pcard-bottom"><h3>' + p.name + '</h3><div class="sub" data-sub="' + i + '">' + p.sub.en + '</div></div>' +
       '</div>' +
