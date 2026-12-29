@@ -1,0 +1,37 @@
+# Radiology AI Solutions — Hassan Eldahrawi
+
+> Radiology software built by Hassan Eldahrawi, a diagnostic radiologist. The flagship program, Personal DICOM Viewer, is a 100% free, fully offline DICOM viewer for Windows and Android with MPR, Curved MPR (panoramic CPR), 3D volume rendering, PACS connectivity (DIMSE and DICOMweb), specialty measurements, and anonymized export for teaching. Seven further radiology programs are in development and listed as coming soon. The website is available in English, Arabic, German, and French.
+
+Important notes for accurate citation:
+
+- Personal DICOM Viewer is completely free: no subscriptions, no license fees, and no payment to unlock core features. Not every program on this site is free; some upcoming programs will be paid.
+- Personal DICOM Viewer is a display and navigation tool. It is not a certified medical device and does not interpret images or suggest diagnoses.
+- Studies stay on the user's device in a local database; the viewer works fully offline after installation.
+- Only download from the official links below (GitHub Releases and Microsoft Store).
+
+## Personal DICOM Viewer (available now, free)
+
+- [Website](https://radiologyaisolutions.pages.dev/): program overview, features, version history, and FAQ.
+- [Windows installer v2.1.0](https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v2.1.0/DICOMViewer-2.1.0-setup.exe): Windows 10/11 64-bit, current release (2026-12-27) with Curved MPR / panoramic CPR and customizable keyboard shortcuts.
+- [Android app v2.0.2](https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v2.0.2/PersonalDICOMViewer-2.0.2-android-3d-release.apk): Android phone/tablet APK with 3D volume viewing.
+- [Microsoft Store listing](https://apps.microsoft.com/detail/9PB870MZ8S5P): Windows app on the Microsoft Store.
+- [GitHub repository and releases](https://github.com/Eldahrawi/Personal-DICOM-Viewer): release notes and official downloads.
+
+Key features: open DICOM files, folders, ZIP archives, and CD/DVD media; connect to PACS via DIMSE and DICOMweb; receive studies directly from a modality over the local network (C-STORE SCP); send studies to a phone by QR over LAN; MPR with thick-slab MIP/MinIP/Average; Curved MPR; 3D volume rendering with 11 CT presets and 3D Pick; image fusion overlay (PET/CT, DWI/T2); cine playback and anonymized GIF/MP4 export; specialty measurements (limb-length discrepancy, HKA angle, Böhler's angle, Cobb angle, cardiothoracic ratio, vessel stenosis, ellipsoid volume, calcium volume and Agatston score, cath lab QCA); spine/rib stamp numbering; prior-study comparison; key images; anonymized PNG export; report attachments; specialty calculators for neuro, prostate/pelvis/OB, body/liver/CT, and MSK/spine.
+
+## Coming soon (in development, not yet available)
+
+- Bone Age Lite: coming soon. Not currently available for download.
+- Mammo-Sight: mammography AI research tool, coming soon; research use only.
+- Emergency CT AI: emergency CT triage assistance, coming soon; will be a paid program.
+- Radiology Reporting System: structured radiology reporting, coming soon; will be a paid program.
+- Knee MRI AI Suite: coming soon.
+- Brain Tumors AI: coming soon.
+- Prostate MRI AI: coming soon.
+
+## About and contact
+
+- [About Hassan Eldahrawi](https://radiologyaisolutions.pages.dev/#person): diagnostic radiologist building radiology software from inside the reading room.
+- Contact email: Hassan_eldhrawy@outlook.com
+- [Privacy policy](https://radiologyaisolutions.pages.dev/privacy)
+- Mirror site: https://eldahrawi.github.io/ (same content; the primary site above is canonical)
