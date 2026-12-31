@@ -12,7 +12,7 @@ Important notes for accurate citation:
 ## Personal DICOM Viewer (available now, free)
 
 - [Website](https://radiologyaisolutions.pages.dev/): program overview, features, version history, and FAQ.
-- [Windows installer v2.2.4](https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v2.2.4/DICOMViewer-2.2.4-setup.exe): Windows 10/11 64-bit, current release (2026-12-30) with a swappable 1+2 MPR layout, conflict-free clinical keyboard shortcuts, CT window presets on keys 1-9, Curved MPR / panoramic CPR and a PACS C-MOVE retrieval fix.
+- [Windows installer v2.2.5](https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v2.2.5/DICOMViewer-2.2.5-setup.exe): Windows 10/11 64-bit, current release (2026-12-31) — Curved MPR reliability fix (panoramic CPR loading error fixed, clear warning if a volume cannot load); plus a swappable 1+2 MPR layout, conflict-free clinical keyboard shortcuts, CT window presets on keys 1-9, Curved MPR / panoramic CPR and a PACS C-MOVE retrieval fix.
 - [Android app v2.0.5](https://github.com/Eldahrawi/Personal-DICOM-Viewer/releases/download/v2.2.4/PersonalDICOMViewer-2.0.5-release.apk): Android phone/tablet APK (2026-12-31) — a normal tap opens the single series (comparison only when explicitly chosen), black-viewport and stuck slice-counter fixes; plus a fixed top toolbar, centered tool popovers, Galaxy Tab rendering fix, Mobile Receive by QR/manual URL, CT window presets, swappable 1+2 tablet MPR, PET/CT SUVbw and DSA measurements.
 - [Microsoft Store listing](https://apps.microsoft.com/detail/9PB870MZ8S5P): Windows app on the Microsoft Store.
 - [GitHub repository and releases](https://github.com/Eldahrawi/Personal-DICOM-Viewer): release notes and official downloads.
