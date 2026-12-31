@@ -25,7 +25,7 @@ Key features: open DICOM files, folders, ZIP archives, and CD/DVD media; connect
 - Mammo-Sight: mammography AI research tool, coming soon; research use only.
 - Emergency CT AI: emergency CT triage assistance, coming soon; will be a paid program.
 - Radiology Reporting System: structured radiology reporting, coming soon; will be a paid program.
-- Knee MRI AI Suite: coming soon.
+- Knee MRI AI v2.0.0: research showcase, coming soon, not available for download. Local CPU (ONNX) detection and grading of 13 knee MRI pathologies — ACL/PCL 3-class grading (reported AUC 0.9083 / 0.7995), meniscus Top-3 subtyping (reported Macro AUC 0.7085), key-slice localization, MobileSAM click-to-segment, 55% confidence gate, DOCX/PDF/XLSX/DICOM SR export. Investigational research and assistive tool only; not cleared for primary autonomous diagnosis.
 - Brain Tumors AI: coming soon.
 - Prostate MRI AI: coming soon.
 
